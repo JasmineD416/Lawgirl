@@ -411,3 +411,7 @@ footer .logo small{color:var(--band-mute)}
 .brand-band{display:flex;justify-content:center;margin-bottom:40px}
 .about-intro{display:flex;justify-content:center}
 .foot-banner{max-width:300px;border-radius:10px}
+
+/* Law School streams */
+.course-idea{margin:0 0 14px;padding:14px 18px;border-left:3px solid var(--pink);background:var(--pink-050);font-family:var(--display);font-size:1.15rem;line-height:1.4;color:var(--ink)}
+.sheets .tile{text-decoration:none}

@@ -1,0 +1,387 @@
+[
+ {
+  "code": "CP101",
+  "slug": "civil-procedure-101",
+  "title": "Civil Procedure 101",
+  "audience": "Lawyers, students, self-represented litigants",
+  "minutes": 169,
+  "precedents": 20,
+  "idea": "Get the dates first — before the merits — because the diary entry protects the client when your view of the claim turns out to be wrong.",
+  "pitch": "From the first phone call to the last order — the real mechanics of an Ontario civil file, in the order they actually happen.",
+  "launchModule": 1,
+  "capstone": {
+   "title": "The Clocks of Ontario Civil Procedure",
+   "url": "/reference-sheets/cp101-clocks-of-civil-procedure.pdf"
+  },
+  "modules": [
+   {
+    "n": "01",
+    "title": "Before You Sue: The Clocks You Cannot Stop",
+    "minutes": 14,
+    "publicCut": "5:40"
+   },
+   {
+    "n": "02",
+    "title": "Where Does This Case Belong?",
+    "minutes": 15,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "03",
+    "title": "The Statement of Claim: What It Must Say",
+    "minutes": 18,
+    "publicCut": "6:00"
+   },
+   {
+    "n": "04",
+    "title": "Issuing and Service",
+    "minutes": 14,
+    "publicCut": "5:00"
+   },
+   {
+    "n": "05",
+    "title": "The Defence — and What Happens Without One",
+    "minutes": 16,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "06",
+    "title": "Documentary Discovery",
+    "minutes": 18,
+    "publicCut": "5:45"
+   },
+   {
+    "n": "07",
+    "title": "Examinations for Discovery",
+    "minutes": 20,
+    "publicCut": "6:00"
+   },
+   {
+    "n": "08",
+    "title": "Motions",
+    "minutes": 18,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "09",
+    "title": "Costs, Offers and How Most Cases Actually End",
+    "minutes": 20,
+    "publicCut": "6:00"
+   },
+   {
+    "n": "10",
+    "title": "Setting Down, Trial and Appeal",
+    "minutes": 16,
+    "publicCut": "5:30"
+   }
+  ]
+ },
+ {
+  "code": "PI201",
+  "slug": "personal-injury-201",
+  "title": "Personal Injury 201",
+  "audience": "Lawyers, clinics, injured people",
+  "minutes": 163,
+  "precedents": 20,
+  "idea": "The benefits track starts in days, and optional coverage cannot be bought after an accident.",
+  "pitch": "Two claims from one accident, running on different clocks — one in days, one in years.",
+  "launchModule": 2,
+  "capstone": {
+   "title": "The Clocks of an Injury Claim",
+   "url": "/reference-sheets/pi201-clocks-of-an-injury-claim.pdf"
+  },
+  "modules": [
+   {
+    "n": "01",
+    "title": "Two Claims, Not One",
+    "minutes": 14,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "02",
+    "title": "What Changed on 1 July 2026",
+    "minutes": 16,
+    "publicCut": "7:00"
+   },
+   {
+    "n": "03",
+    "title": "The Deadlines After an Accident",
+    "minutes": 15,
+    "publicCut": "6:00"
+   },
+   {
+    "n": "04",
+    "title": "Accident Benefits in Practice",
+    "minutes": 20,
+    "publicCut": "6:00"
+   },
+   {
+    "n": "05",
+    "title": "Catastrophic Impairment",
+    "minutes": 16,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "06",
+    "title": "The Threshold and the Deductible",
+    "minutes": 18,
+    "publicCut": "6:30"
+   },
+   {
+    "n": "07",
+    "title": "Slip, Trip and Fall",
+    "minutes": 15,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "08",
+    "title": "Proving the Injury",
+    "minutes": 17,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "09",
+    "title": "Surveillance, Social Media and Credibility",
+    "minutes": 14,
+    "publicCut": "5:00"
+   },
+   {
+    "n": "10",
+    "title": "Valuing and Settling the Claim",
+    "minutes": 18,
+    "publicCut": "6:00"
+   }
+  ]
+ },
+ {
+  "code": "PD201",
+  "slug": "property-damage-law",
+  "title": "Property Damage Law",
+  "audience": "Lawyers, brokers, homeowners",
+  "minutes": 161,
+  "precedents": 20,
+  "idea": "Photograph before the clean-up, and diarise from the loss. Buy the endorsement before the water arrives.",
+  "pitch": "The claims nobody teaches you — and the deadline that starts the day the water appears, not the day the insurer says no.",
+  "launchModule": 2,
+  "capstone": {
+   "title": "The Clocks of a Property Claim",
+   "url": "/reference-sheets/pd201-clocks-of-a-property-claim.pdf"
+  },
+  "modules": [
+   {
+    "n": "01",
+    "title": "Three Routes, One Puddle",
+    "minutes": 14,
+    "publicCut": "5:00"
+   },
+   {
+    "n": "02",
+    "title": "The Opt-Out That Leaves You With Nothing",
+    "minutes": 16,
+    "publicCut": "6:30"
+   },
+   {
+    "n": "03",
+    "title": "The Clock Starts on the Day of the Loss",
+    "minutes": 15,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "04",
+    "title": "The First Seventy-Two Hours",
+    "minutes": 14,
+    "publicCut": "6:00"
+   },
+   {
+    "n": "05",
+    "title": "What the Policy Actually Covers",
+    "minutes": 18,
+    "publicCut": "5:00"
+   },
+   {
+    "n": "06",
+    "title": "Why the First Cheque Is Small",
+    "minutes": 16,
+    "publicCut": "6:00"
+   },
+   {
+    "n": "07",
+    "title": "Appraisal: When You Disagree on the Number",
+    "minutes": 15,
+    "publicCut": "5:00"
+   },
+   {
+    "n": "08",
+    "title": "When the Insurer Says No",
+    "minutes": 18,
+    "publicCut": "6:00"
+   },
+   {
+    "n": "09",
+    "title": "When Someone Else Did It",
+    "minutes": 18,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "10",
+    "title": "Proving the Loss and Getting Paid",
+    "minutes": 17,
+    "publicCut": "5:30"
+   }
+  ]
+ },
+ {
+  "code": "FIRM301",
+  "slug": "opening-a-law-firm",
+  "title": "Opening a Law Firm",
+  "audience": "New firms, sole practitioners",
+  "minutes": 173,
+  "precedents": 20,
+  "idea": "Almost none of it is difficult, and almost all of it is fatal to ignore.",
+  "pitch": "The business of law they skip in law school, and the compliance floor nobody hands you on day one.",
+  "launchModule": 4,
+  "capstone": {
+   "title": "The Obligations of an Ontario Practice",
+   "url": "/reference-sheets/firm301-obligations-of-an-ontario-practice.pdf"
+  },
+  "modules": [
+   {
+    "n": "01",
+    "title": "Before You Open",
+    "minutes": 16,
+    "publicCut": "6:00"
+   },
+   {
+    "n": "02",
+    "title": "The Regulatory Floor",
+    "minutes": 18,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "03",
+    "title": "Structure, and What It Does Not Protect You From",
+    "minutes": 15,
+    "publicCut": "5:00"
+   },
+   {
+    "n": "04",
+    "title": "Trust Accounting",
+    "minutes": 22,
+    "publicCut": "5:00"
+   },
+   {
+    "n": "05",
+    "title": "Knowing Who Your Client Is",
+    "minutes": 16,
+    "publicCut": "5:00"
+   },
+   {
+    "n": "06",
+    "title": "Getting Clients Without Breaking the Rules",
+    "minutes": 18,
+    "publicCut": "6:30"
+   },
+   {
+    "n": "07",
+    "title": "Pricing, Billing and Actually Getting Paid",
+    "minutes": 17,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "08",
+    "title": "The Systems That Prevent Claims",
+    "minutes": 18,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "09",
+    "title": "The First Hire, and Everyone After",
+    "minutes": 16,
+    "publicCut": "5:00"
+   },
+   {
+    "n": "10",
+    "title": "Growing, Leaving and Winding Down",
+    "minutes": 17,
+    "publicCut": "5:30"
+   }
+  ]
+ },
+ {
+  "code": "XB401",
+  "slug": "cross-border-private-lending",
+  "title": "Cross-Border Private Lending",
+  "audience": "Private lenders, brokers, counsel on both sides",
+  "minutes": 178,
+  "precedents": 20,
+  "idea": "There is no American law. There is the law of the state where the dirt is.",
+  "pitch": "Lending between Canada and the U.S., decoded — licensing, usury, structure, security and enforcement.",
+  "launchModule": 2,
+  "capstone": {
+   "title": "The Questions of a Cross-Border Loan",
+   "url": "/reference-sheets/xb401-questions-of-a-cross-border-loan.pdf"
+  },
+  "modules": [
+   {
+    "n": "01",
+    "title": "Before You Lend Across the Border",
+    "minutes": 16,
+    "publicCut": "6:00"
+   },
+   {
+    "n": "02",
+    "title": "Fifty Regulators, Not One",
+    "minutes": 20,
+    "publicCut": "6:30"
+   },
+   {
+    "n": "03",
+    "title": "The Rate That Voids the Loan",
+    "minutes": 18,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "04",
+    "title": "Structure, Tax and the Withholding Nobody Budgeted For",
+    "minutes": 19,
+    "publicCut": "5:00"
+   },
+   {
+    "n": "05",
+    "title": "Raising the Money",
+    "minutes": 18,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "06",
+    "title": "Underwriting a U.S. Deal from Canada",
+    "minutes": 16,
+    "publicCut": "5:30"
+   },
+   {
+    "n": "07",
+    "title": "Security, Title and the Deed of Trust",
+    "minutes": 17,
+    "publicCut": "5:00"
+   },
+   {
+    "n": "08",
+    "title": "The Loan Documents, and What Travels",
+    "minutes": 16,
+    "publicCut": "5:00"
+   },
+   {
+    "n": "09",
+    "title": "When It Goes Wrong",
+    "minutes": 20,
+    "publicCut": "6:00"
+   },
+   {
+    "n": "10",
+    "title": "Compliance, and the Practice You Are Building",
+    "minutes": 18,
+    "publicCut": "5:30"
+   }
+  ]
+ }
+]
