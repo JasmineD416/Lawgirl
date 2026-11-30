@@ -415,3 +415,12 @@ footer .logo small{color:var(--band-mute)}
 /* Law School streams */
 .course-idea{margin:0 0 14px;padding:14px 18px;border-left:3px solid var(--pink);background:var(--pink-050);font-family:var(--display);font-size:1.15rem;line-height:1.4;color:var(--ink)}
 .sheets .tile{text-decoration:none}
+
+/* Course video series */
+.video-series{margin:56px 0 24px;padding-top:36px;border-top:1px solid var(--line)}
+.video-series h2{font-family:var(--display);font-weight:500;font-size:clamp(1.6rem,3.4vw,2.2rem);margin:.2rem 0 .5rem}
+.video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;margin:22px 0}
+.video-grid figure{margin:0}
+.video-frame{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-grid figcaption{margin-top:10px;font-weight:600;color:var(--ink)}
