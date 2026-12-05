@@ -522,3 +522,6 @@ footer{background:var(--band);border-top:3px solid var(--pink)}
 @media (max-width:720px){.page-intro{padding-block:52px 28px}.page-intro::after{width:70vw;height:180px;opacity:.8}}
 :root[data-theme="dark"] .badge{background:var(--pink);color:#fff}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .badge{background:var(--pink);color:#fff}}
+/* display serif: keep f and i as separate letters (no fused "fi" ligature) and ease the tight tracking around f */
+h1,h2,h3,h4,.logo,.wordmark,.pod-h,.sub-h,.cover .t,.tile h4,.ep .et,.art .h,.press .out{font-variant-ligatures:no-common-ligatures;font-feature-settings:"liga" 0,"clig" 0}
+.hero h1 em{letter-spacing:-.01em}
