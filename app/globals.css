@@ -452,3 +452,72 @@ footer .logo small{color:var(--band-mute)}
 .about .portrait img{object-position:50% 20%}
 @media (min-width:861px){.hero-photo .hero-media{bottom:auto;height:clamp(560px,82vh,780px)}}
 .hero-photo .cred{position:relative;background:var(--ivory);border-top:0}
+
+/* ==== 2026 site-wide refresh: gallery white, glossy magenta, black, silver ==== */
+:root{--radius:20px;--radius-sm:14px;--lift:0 26px 50px -30px rgba(20,17,20,.42);--glass:linear-gradient(135deg,rgba(224,21,127,.16),rgba(224,21,127,0) 60%)}
+/* header: crisp white bar, black wordmark, magenta pill CTA */
+header.nav{background:color-mix(in srgb,var(--ivory) 92%,transparent);border-bottom-color:var(--line)}
+.logo,.wordmark{color:var(--ink)}
+.nav-links a{color:var(--ink);font-weight:600}
+.nav-links a[aria-current="page"]{color:var(--pink);box-shadow:inset 0 -2px 0 var(--pink);padding-bottom:4px}
+/* buttons: black primary with magenta hover; nav CTA stays magenta */
+.btn,.button{background:var(--ink);color:var(--ivory) !important;box-shadow:0 12px 26px -16px rgba(20,17,20,.7);letter-spacing:.01em;transition:background .2s,transform .2s,box-shadow .2s}
+.btn:hover,.button:hover{background:var(--pink);color:#fff !important;transform:translateY(-1px)}
+.nav-links .btn{background:var(--pink);color:#fff !important}
+.nav-links .btn:hover{background:var(--ink);color:var(--ivory) !important}
+.btn.ghost,.button.outline{background:transparent;color:var(--ink) !important;box-shadow:inset 0 0 0 1.4px var(--ink)}
+.btn.ghost:hover,.button.outline:hover{background:var(--ink);color:var(--ivory) !important}
+.tlink,.text-link{color:var(--pink)}
+/* kickers get a short magenta rule, like the stair rail in the photo */
+.kicker,.eyebrow{display:flex;align-items:center;gap:10px;letter-spacing:.18em}
+.kicker::before,.eyebrow::before{content:"";width:26px;height:2px;background:var(--pink);border-radius:2px;flex:none}
+.hero-photo .kicker::before{background:#E0157F}
+/* page headers: editorial type with a soft magenta glass glow on the right */
+.page-intro{position:relative;isolation:isolate;padding-block:76px 44px}
+.page-intro::after{content:"";position:absolute;z-index:-1;top:-40px;right:max(-60px,calc(50% - 680px));width:min(52vw,560px);height:360px;background:radial-gradient(closest-side,rgba(224,21,127,.14),rgba(224,21,127,.05) 55%,rgba(224,21,127,0));pointer-events:none}
+.page-intro h1{letter-spacing:-.025em;line-height:1}
+.course-header + main .page-intro::after,.studio .page-intro::after{display:none}
+/* sections and alternating bands */
+.alt{background:linear-gradient(180deg,var(--blush),color-mix(in srgb,var(--blush) 60%,var(--ivory)))}
+.sec-head h2,.sub-h{letter-spacing:-.02em}
+/* cards: white, hairline, generous radius, soft lift and a magenta edge on hover */
+.tile,.path-card,.press a,.entity,.prod,.kb-feature,.stack-feature{border-radius:var(--radius);border-color:var(--line);background:var(--card)}
+.tile,.path-card,.press a,.entity,.prod{transition:border-color .25s,transform .25s,box-shadow .25s}
+.tile:hover,.path-card:hover,.press a:hover,.entity:hover,.prod:hover{border-color:color-mix(in srgb,var(--pink) 55%,transparent);transform:translateY(-4px);box-shadow:var(--lift)}
+.kb-feature,.stack-feature{box-shadow:var(--lift);position:relative;overflow:hidden}
+.kb-feature::before,.stack-feature::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--pink),#F47CB7 45%,var(--silver))}
+.path-card .t,.tile h4,.press .out,.entity .name{letter-spacing:-.01em}
+.badge{background:var(--ink);color:var(--ivory);letter-spacing:.04em}
+.chip{border-radius:999px;background:var(--ivory)}
+.chip.star{background:var(--pink);color:#fff}
+/* books, podcast and article lists */
+.book .cover{border-radius:6px 14px 14px 6px;box-shadow:0 26px 40px -24px rgba(20,17,20,.55)}
+.pod-art{border-radius:var(--radius)}
+.ep .play{background:var(--ink);color:var(--ivory)}
+.ep:hover .play{background:var(--pink);color:#fff}
+.art .h{transition:color .2s}
+.art:hover .h{color:var(--pink)}
+.tabs button{border-radius:999px}
+.tabs button[aria-pressed="true"],.tabs button.active{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
+.toolbar select,.search input{border-radius:999px}
+/* portraits: thin silver frame instead of the white inset line */
+.portrait{border-radius:var(--radius);box-shadow:var(--lift)}
+.portrait::after{border-color:rgba(255,255,255,.55)}
+/* newsletter band: black with a magenta glass glow */
+.news{background:radial-gradient(70% 120% at 100% 0%,rgba(224,21,127,.38),rgba(224,21,127,0) 60%),radial-gradient(50% 90% at 0% 100%,rgba(201,198,203,.14),rgba(201,198,203,0) 70%),var(--band)}
+.news .kicker,.news .tlink{color:#FF7DBE}
+.news .kicker::before{background:#FF7DBE}
+.news .btn{background:var(--pink);color:#fff !important}
+.news .btn:hover{background:#fff;color:var(--band) !important}
+/* footer: black, silver hairlines */
+footer{background:var(--band);border-top:3px solid var(--pink)}
+.foot-col a:hover,.foot-links a:hover{color:#FF7DBE}
+/* course, account and studio pages */
+.course-header,.studio-header{background:var(--ivory);border-bottom:1px solid var(--line)}
+.course-layout aside{border-radius:var(--radius)}
+.course-layout aside button.selected{color:var(--pink)}
+.account-form input,.cert-form input,.certificate-claim input{border-radius:12px}
+.video-frame{border-radius:var(--radius-sm);box-shadow:var(--lift)}
+@media (max-width:720px){.page-intro{padding-block:52px 28px}.page-intro::after{width:70vw;height:180px;opacity:.8}}
+:root[data-theme="dark"] .badge{background:var(--pink);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .badge{background:var(--pink);color:#fff}}
