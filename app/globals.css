@@ -2,10 +2,10 @@
 /* Law Girl design system: pink/ink palette, Fraunces display + Manrope body, light and dark mode.
    Accent words are <em> set upright in pink; there is no italic display text. */
 :root{
-  --pink:#E31C79;--pink-deep:#C4155F;--pink-050:#FDEBF4;--blush:#FBF1F5;
-  --ink:#2A0A1E;--ink-soft:#6B4356;--ivory:#FFFCFA;--gold:#9A6F2C;
-  --line:rgba(42,10,30,.12);--card:#FFFFFF;--shadow:0 18px 50px -28px rgba(42,10,30,.35);
-  --band:#2A0A1E;--band-fg:#FBEFF4;--band-soft:#E7CFD9;--band-mute:#C9A9B7;--plate:#FFFFFF;
+  --pink:#E0157F;--pink-deep:#B80F67;--pink-050:#FDEAF4;--blush:#F8F5F7;
+  --ink:#141114;--ink-soft:#5F5860;--ivory:#FFFFFF;--gold:#9A6F2C;--silver:#C9C6CB;
+  --line:rgba(20,17,20,.10);--card:#FFFFFF;--shadow:0 24px 60px -32px rgba(20,17,20,.35);
+  --band:#111012;--band-fg:#FBEFF4;--band-soft:#E7CFD9;--band-mute:#C9A9B7;--plate:#FFFFFF;
   --display:"Fraunces",Georgia,"Times New Roman",serif;
   --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
   /* aliases used by Owner Studio, course and account pages */
@@ -424,3 +424,31 @@ footer .logo small{color:var(--band-mute)}
 .video-frame{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}
 .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .video-grid figcaption{margin-top:10px;font-weight:600;color:var(--ink)}
+
+/* 2026 revamp: photo hero */
+.hero-photo{position:relative;padding:0;overflow:hidden;background:#fff}
+.hero-photo .hero-media{position:absolute;inset:0}
+.hero-photo .hero-media img{width:100%;height:100%;object-fit:cover;object-position:72% 22%}
+.hero-photo .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.92) 0%,rgba(255,255,255,.78) 30%,rgba(255,255,255,0) 58%)}
+.hero-photo .hero-inner{position:relative;min-height:clamp(560px,82vh,780px);display:flex;align-items:center}
+.hero-photo .hero-copy{max-width:560px;padding-block:72px}
+.hero-photo h1{color:#141114;font-size:clamp(3.2rem,7vw,5.8rem);line-height:.95}
+.hero-photo .lede{color:#4a444b;max-width:44ch}
+.hero-photo .kicker{color:#E0157F}
+.hero-photo .cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:2rem}
+.hero-photo .tlink{color:#141114}
+.hero-photo .tlink:hover{color:#E0157F}
+.hero-photo .btn{background:#141114;box-shadow:0 12px 30px -14px rgba(20,17,20,.6)}
+.hero-photo .btn:hover{background:#E0157F}
+.hero-photo + .cred,.hero-photo .cred{margin-top:0}
+@media (max-width:860px){
+  .hero-photo .hero-media{position:relative;aspect-ratio:4/3}
+  .hero-photo .hero-media img{object-position:76% 20%}
+  .hero-photo .hero-media::after{background:linear-gradient(180deg,rgba(255,255,255,0) 70%,#fff 100%)}
+  .hero-photo .hero-inner{min-height:0}
+  .hero-photo .hero-copy{padding-block:8px 44px}
+}
+:root[data-theme="dark"] .hero-photo,.hero-photo{color-scheme:light}
+.about .portrait img{object-position:50% 20%}
+@media (min-width:861px){.hero-photo .hero-media{bottom:auto;height:clamp(560px,82vh,780px)}}
+.hero-photo .cred{position:relative;background:var(--ivory);border-top:0}
