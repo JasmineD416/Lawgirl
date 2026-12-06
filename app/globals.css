@@ -560,3 +560,35 @@ h1,h2,h3,h4,.logo,.wordmark,.pod-h,.sub-h,.cover .t,.tile h4,.ep .et,.art .h,.pr
 @media (max-width:860px){.res-list{grid-template-columns:1fr}}
 /* keep heading glows inside the viewport on phones */
 html,body{overflow-x:clip}
+
+/* ==== Metallic, sharp-edged buttons ==== */
+:root{
+  --chrome-black:linear-gradient(180deg,#5a565d 0%,#2b282d 38%,#0c0b0d 52%,#1d1b1f 78%,#3a363c 100%);
+  --chrome-pink:linear-gradient(180deg,#ff8cc4 0%,#ec2f8f 36%,#b80f67 52%,#d0177a 80%,#f05aa6 100%);
+  --chrome-silver:linear-gradient(180deg,#ffffff 0%,#eceaee 34%,#c3bfc7 52%,#dedbe1 78%,#f7f6f8 100%);
+  --chrome-edge:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(0,0,0,.35);
+}
+.btn,.button,.tabs button,.certificate-tools button,.print-button,.chip.star,.ep .play,.nav-dd-btn.metal{border-radius:0 !important}
+.btn,.button,.certificate-tools button,.print-button{position:relative;overflow:hidden;isolation:isolate;background:var(--chrome-black) !important;color:#fff !important;border:1px solid #000 !important;box-shadow:var(--chrome-edge),0 14px 26px -16px rgba(20,17,20,.75) !important;text-shadow:0 -1px 0 rgba(0,0,0,.45);letter-spacing:.04em;text-transform:uppercase;font-size:.84rem;font-weight:700;padding:.85rem 1.45rem}
+.btn::after,.button::after,.certificate-tools button::after,.print-button::after{content:"";position:absolute;inset:-2px;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.5) 48%,rgba(255,255,255,.12) 54%,transparent 70%);transform:translateX(-130%);transition:transform .7s ease;pointer-events:none}
+.btn > *,.button > *{position:relative}
+.btn:hover::after,.button:hover::after,.certificate-tools button:hover::after,.print-button:hover::after,.btn:focus-visible::after,.button:focus-visible::after{transform:translateX(130%)}
+.btn:hover,.button:hover,.certificate-tools button:hover,.print-button:hover{background:var(--chrome-pink) !important;border-color:#8e0b50 !important;color:#fff !important;transform:translateY(-1px)}
+/* magenta chrome for the headline calls to action */
+.nav-links .btn,.news .btn,.chip.star{background:var(--chrome-pink) !important;border:1px solid #8e0b50 !important;color:#fff !important;box-shadow:var(--chrome-edge),0 12px 24px -16px rgba(184,15,103,.8) !important;text-shadow:0 -1px 0 rgba(90,0,45,.45)}
+.nav-links .btn:hover,.news .btn:hover{background:var(--chrome-black) !important;border-color:#000 !important;color:#fff !important}
+.news .btn:hover{background:var(--chrome-silver) !important;color:#141114 !important;text-shadow:none;border-color:#a9a5ac !important}
+/* silver chrome for secondary buttons */
+.btn.ghost,.button.outline,.button.cream{background:var(--chrome-silver) !important;color:#141114 !important;border:1px solid #a9a5ac !important;text-shadow:0 1px 0 rgba(255,255,255,.7);box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 rgba(0,0,0,.12),0 10px 22px -16px rgba(20,17,20,.5) !important}
+.btn.ghost:hover,.button.outline:hover,.button.cream:hover{background:var(--chrome-black) !important;color:#fff !important;border-color:#000 !important;text-shadow:0 -1px 0 rgba(0,0,0,.45)}
+.button.small{padding:.6rem 1rem;font-size:.78rem}
+/* filters, play buttons, download chip */
+.tabs button{background:var(--chrome-silver);border:1px solid #bdb9c1;color:#3b363d;box-shadow:inset 0 1px 0 #fff;text-transform:uppercase;letter-spacing:.06em;font-size:.78rem;font-weight:700}
+.tabs button:hover{border-color:#8f8a93;color:#141114}
+.tabs button[aria-pressed="true"],.tabs button.active{background:var(--chrome-black);border-color:#000;color:#fff;box-shadow:var(--chrome-edge)}
+.ep .play{background:var(--chrome-black);color:#fff;border:1px solid #000;box-shadow:var(--chrome-edge)}
+.ep:hover .play{background:var(--chrome-pink);border-color:#8e0b50;color:#fff}
+.chip.star{padding:.38rem .8rem;letter-spacing:.02em}
+@media (prefers-reduced-motion:reduce){.btn::after,.button::after,.certificate-tools button::after,.print-button::after{transition:none}}
+.nav-links .btn{white-space:nowrap;padding:.62rem 1rem;font-size:.72rem;letter-spacing:.06em}
+@media (min-width:861px){.nav-links > a{white-space:nowrap}}
