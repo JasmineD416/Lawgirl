@@ -612,3 +612,29 @@ html,body{overflow-x:clip}
 .bb-cats{flex-wrap:nowrap;font-size:1.42cqi;letter-spacing:.11em}
 .bb-cats span+span::before{margin:0 .9em}
 @media (max-width:560px){.bb-cats{flex-wrap:wrap;font-size:2.3cqi}}
+
+/* Awards & As seen in */
+.aw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.aw{display:flex;gap:18px;align-items:flex-start;background:#fff;border:1px solid var(--line);padding:20px 20px 18px;border-radius:0;transition:border-color .2s,transform .2s,box-shadow .2s}
+.aw:hover{border-color:#cfcbd2;transform:translateY(-2px);box-shadow:0 18px 34px -26px rgba(20,17,20,.45)}
+.aw.win{border-top:3px solid transparent;border-image:linear-gradient(90deg,#ff8cc4,#e0157f 40%,#a80c5c 60%,#f05aa6) 1;border-image-slice:1}
+.aw-logo{flex:0 0 84px;height:84px;display:grid;place-items:center}
+.aw-logo img{max-width:84px;max-height:84px;width:auto;height:auto;object-fit:contain}
+.rc-mark{width:72px;height:72px;display:grid;place-items:center;background:var(--chrome-silver);border:1px solid #bdb9c1;box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 rgba(0,0,0,.08);font-family:var(--display);font-weight:600;font-size:1.2rem;color:#141114;letter-spacing:.02em;text-shadow:0 1px 0 #fff}
+.aw-body{min-width:0}
+.aw-status{display:block;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+.aw h3{font-family:var(--display);font-weight:500;font-size:1.14rem;line-height:1.25;margin:.3rem 0 .35rem}
+.aw p{margin:0;font-size:.9rem;color:var(--ink-soft);line-height:1.45}
+.seen{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:12px}
+.seen-tile{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:14px;padding:22px 14px 14px;background:#fff;border:1px solid var(--line);border-radius:0;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s,box-shadow .2s}
+a.seen-tile:hover{border-color:var(--pink);transform:translateY(-2px);box-shadow:0 18px 34px -26px rgba(184,15,103,.55)}
+.seen-logo{height:54px;width:100%;display:flex;align-items:center;justify-content:center}
+.seen-logo img{max-height:48px;max-width:100%;width:auto;height:auto;object-fit:contain}
+.seen-word{font-family:var(--display);font-weight:600;font-style:italic;font-size:1.3rem;line-height:1.1;text-align:center;color:#141114}
+.seen-name{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);text-align:center;line-height:1.35}
+@media (max-width:1000px){.aw-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.aw-grid{grid-template-columns:1fr}.seen{grid-template-columns:repeat(2,1fr)}.aw-logo{flex-basis:64px;height:64px}.aw-logo img{max-width:64px;max-height:64px}.rc-mark{width:60px;height:60px;font-size:1rem}}
+.aw{flex-direction:column;gap:14px}
+.aw-logo{flex:none;width:100%;height:84px;display:flex;align-items:center;justify-content:flex-start;padding-bottom:14px;border-bottom:1px solid var(--line);box-sizing:content-box}
+.aw-logo img{max-width:min(220px,100%);max-height:84px}
+@media (max-width:640px){.aw-logo{height:68px}.aw-logo img{max-height:68px;max-width:200px}}
