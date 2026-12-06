@@ -592,3 +592,23 @@ html,body{overflow-x:clip}
 @media (prefers-reduced-motion:reduce){.btn::after,.button::after,.certificate-tools button::after,.print-button::after{transition:none}}
 .nav-links .btn{white-space:nowrap;padding:.62rem 1rem;font-size:.72rem;letter-spacing:.06em}
 @media (min-width:861px){.nav-links > a{white-space:nowrap}}
+
+/* Brand banner, rebuilt crisp */
+.brand-banner{container-type:inline-size;position:relative;overflow:hidden;width:100%;max-width:720px;border-radius:0 !important;background:#fff;border:1px solid #d9d6dc;box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 5px #ece9ee,0 22px 44px -28px rgba(42,10,30,.45);padding:5.2% 6% 4.2%;text-align:center}
+.brand-banner::before,.brand-banner::after{content:"";position:absolute;width:15%;aspect-ratio:1;background:linear-gradient(135deg,#ff9fcf 0%,#ec2f8f 30%,#a80c5c 52%,#e0157f 72%,#ff7ab9 100%);pointer-events:none}
+.brand-banner::before{top:0;left:0;clip-path:polygon(0 0,100% 0,0 62%)}
+.brand-banner::after{bottom:0;right:0;clip-path:polygon(100% 38%,100% 100%,0 100%)}
+.brand-banner picture{display:block}
+.bb-sig{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.bb-tag{display:flex;align-items:center;gap:3.2cqi;margin:2.2cqi 0 0;font-family:var(--display);font-style:italic;font-weight:500;font-size:4.6cqi;line-height:1.1;color:#141114;white-space:nowrap}
+.bb-tag::before,.bb-tag::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#c0136f 40%,#c0136f)}
+.bb-tag::after{background:linear-gradient(90deg,#c0136f,#c0136f 60%,transparent)}
+.bb-cats{display:flex;justify-content:center;flex-wrap:wrap;gap:0;margin:2.6cqi 0 0;font-family:var(--body);font-weight:700;font-size:1.62cqi;letter-spacing:.14em;text-transform:uppercase;color:#141114;white-space:nowrap}
+.bb-cats span+span::before{content:"";display:inline-block;width:.55em;height:.55em;border-radius:50%;background:#e0157f;margin:0 1.1em;vertical-align:.12em}
+.foot-banner{max-width:320px;padding:5% 6% 4%}
+.foot-banner .bb-cats{display:none}
+@media (max-width:560px){.bb-cats{font-size:2.3cqi;row-gap:1.2cqi}.bb-tag{font-size:5.4cqi}}
+.brand-banner::before,.brand-banner::after{width:11%}
+.bb-cats{flex-wrap:nowrap;font-size:1.42cqi;letter-spacing:.11em}
+.bb-cats span+span::before{margin:0 .9em}
+@media (max-width:560px){.bb-cats{flex-wrap:wrap;font-size:2.3cqi}}
