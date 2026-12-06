@@ -26,8 +26,6 @@
   --band:#0E030A;--band-fg:#FBEFF4;--band-soft:#E7CFD9;--band-mute:#B996A7;color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
@@ -638,3 +636,15 @@ a.seen-tile:hover{border-color:var(--pink);transform:translateY(-2px);box-shadow
 .aw-logo{flex:none;width:100%;height:84px;display:flex;align-items:center;justify-content:flex-start;padding-bottom:14px;border-bottom:1px solid var(--line);box-sizing:content-box}
 .aw-logo img{max-width:min(220px,100%);max-height:84px}
 @media (max-width:640px){.aw-logo{height:68px}.aw-logo img{max-height:68px;max-width:200px}}
+
+/* Recognition bar near top of About */
+.rec-bar{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;max-width:1100px;margin:34px auto 0;padding:18px 22px;background:#fff;border:1px solid var(--line);border-top:3px solid transparent;border-image:linear-gradient(90deg,#c9c6cb,#ffffff 30%,#a9a5ac 55%,#efedf0 80%,#c9c6cb) 1;box-shadow:0 18px 36px -30px rgba(20,17,20,.5)}
+.rec-bar .kicker{margin:0 0 8px}
+.rec-bar-logos{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.rec-bar-logos img{height:24px;width:auto;max-width:130px;object-fit:contain}
+.rec-more{font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.rec-bar-links{display:flex;gap:10px;flex-wrap:wrap}
+.rec-bar-links .btn{font-size:.74rem;padding:.7rem 1.1rem;white-space:nowrap}
+.anchor{scroll-margin-top:96px}
+@media (max-width:640px){.rec-bar{padding:16px}.rec-bar-logos{gap:14px}.rec-bar-logos img{height:20px;max-width:100px}.rec-bar-links{width:100%}.rec-bar-links .btn{flex:1;justify-content:center;text-align:center}}
+.rec-bar{margin-bottom:44px}
