@@ -56,7 +56,10 @@ function clocksFor(s:Scenario,o:{crown:boolean,municipal:boolean,denial:boolean}
     c.push({id:'trustee',kind:'legal',years:2,from:'incident',title:'Start a claim for the injuries of the person who died',detail:'Under the Trustee Act this clock runs from the date of death, with no discoverability rule to extend it.',risk:'Ends the claim if missed'});
     c.push(EVIDENCE);
   }
-  if(o.crown)c.push({id:'crown',kind:'legal',from:'crown',days:-60,title:'Give notice to the Ontario government (provincial Crown)',detail:'Notice must be served at least 60 days before a lawsuit is started against the provincial Crown, or the proceeding is a nullity. The date shown is the latest notice date that still leaves room to sue within two years.',risk:'Lawsuit is a nullity without it'});
+  if(o.crown){
+    c.push({id:'crownproperty',kind:'legal',days:10,from:'incident',title:'If it involves Ontario government property, give notice within 10 days',detail:'Where the claim comes from the condition of property the province owns, occupies or controls (a provincial building, park or highway, for example), notice of the claim must be served on the Crown no later than 10 days after the event. Crown Liability and Proceedings Act, 2019, s. 18(4).',risk:'Lawsuit is a nullity without it'});
+    c.push({id:'crown',kind:'legal',from:'crown',title:'Serve notice of claim on the Ontario government before suing',detail:'No lawsuit for damages can be started against the provincial Crown until at least 60 days after notice is served, and a lawsuit started without notice is a nullity. The date shown is the latest day to serve it: the end of the two-year limitation period. If the 60 days then run past that date, the limitation period is extended to seven days after they end. Serving early is far safer. Crown Liability and Proceedings Act, 2019, s. 18(1), (3) and (6).',risk:'Lawsuit is a nullity without it'});
+  }
   return c;
 }
 
@@ -84,7 +87,7 @@ export default function ClockCheck(){
       let due:Date|null=null;
       if(c.from==='incident'&&inc)due=c.years?addMonths(inc,12*c.years):c.months?addMonths(inc,c.months):addDays(inc,c.days||0);
       if(c.from==='denial'&&den)due=addMonths(den,12*(c.years||2));
-      if(c.from==='crown'&&limitBase)due=addDays(limitBase,-60);
+      if(c.from==='crown'&&limitBase)due=limitBase;
       return {...c,due};
     }).sort((a,b)=>(a.due?+a.due:Infinity)-(b.due?+b.due:Infinity)||(a.kind==='info'?1:0)-(b.kind==='info'?1:0));
   },[s,inc&&+inc,den&&+den,crown,municipal]);
@@ -122,7 +125,7 @@ export default function ClockCheck(){
       {passed.length>0&&<div className="cc-alert" role="alert"><b>{passed.length===1?'One legal deadline appears to have passed.':passed.length+' legal deadlines appear to have passed.'}</b> A passed deadline is not always the end: some can be excused, and the limitation period may have started later than the date you entered. Speak to a lawyer now rather than later.</div>}
       {minor&&<div className="cc-note">When the injured person is under 18 or incapable, limitation periods can work differently, and a settlement usually needs a judge’s approval. Get advice on your own facts.</div>}
       <ol className="cc-list">{results.map(r=>{const d=r.due?diff(r.due):null;const state=d===null?'':d<0?' past':d<=14?' soon':'';return <li key={r.id} className={'cc-item '+r.kind+state}>
-        <div className="cc-when">{r.due?<><b>{fmt(r.due)}</b><span className="cc-count">{d!<0?(-d!)+' day'+(d===-1?'':'s')+' ago':d===0?'Today':d===1?'Tomorrow':'In '+d+' days'}</span></>:<b>{r.label||(r.days===7?'7 days':r.days===60?'60 days':r.days===10?'10 days':r.days===120?'120 days':r.days===30?'About 30 days':r.days===0?'Day one':r.months?r.months+' months':r.years?r.years+' years':r.from==='crown'?'60 days before suing':'')}</b>}</div>
+        <div className="cc-when">{r.due?<><b>{fmt(r.due)}</b><span className="cc-count">{d!<0?(-d!)+' day'+(d===-1?'':'s')+' ago':d===0?'Today':d===1?'Tomorrow':'In '+d+' days'}</span></>:<b>{r.label||(r.days===7?'7 days':r.days===60?'60 days':r.days===10?'10 days':r.days===120?'120 days':r.days===30?'About 30 days':r.days===0?'Day one':r.months?r.months+' months':r.years?r.years+' years':r.from==='crown'?'Before the limitation period ends':'')}</b>}</div>
         <div className="cc-what"><span className="cc-tag">{r.kind==='legal'?'Legal deadline':r.kind==='practical'?'Practical deadline':'Good to know'}{r.risk?' · '+r.risk:''}</span><h3>{r.title}</h3><p>{r.detail}</p></div>
       </li>})}</ol>
       <div className="cc-next">
@@ -130,6 +133,6 @@ export default function ClockCheck(){
         <div><h3>Need advice on your own facts?</h3><p>Jasmine Daya &amp; Co. acts for injured people and property owners across Ontario.</p><a className="btn" href="https://jasminedayalaw.com/contact/" target="_blank" rel="noopener">Contact Jasmine Daya &amp; Co.</a></div>
       </div>
     </section>}
-    <p className="fine cc-fine">Legal education, not legal advice. No lawyer-client relationship is created by using this tool. It covers common Ontario deadlines as at 19 September 2026 and is not a complete list: your situation may involve other notices, shorter policy periods or a later start date. Every period must be verified against the current legislation, and your policy, before you rely on it. Nothing you enter is sent or stored; the dates are worked out in your browser.</p>
+    <p className="fine cc-fine">Legal education, not legal advice. No lawyer-client relationship is created by using this tool. It covers common Ontario deadlines as at 19 September 2026 (the Ontario government notice rules were checked against the Crown Liability and Proceedings Act, 2019 as consolidated to 27 November 2026) and is not a complete list: your situation may involve other notices, shorter policy periods or a later start date. Every period must be verified against the current legislation, and your policy, before you rely on it. Nothing you enter is sent or stored; the dates are worked out in your browser.</p>
   </div>;
 }
