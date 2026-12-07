@@ -57,7 +57,7 @@ function clocksFor(s:Scenario,o:{crown:boolean,municipal:boolean,denial:boolean}
     c.push(EVIDENCE);
   }
   if(o.crown){
-    c.push({id:'crownproperty',kind:'legal',days:10,from:'incident',title:'If it involves Ontario government property, give notice within 10 days',detail:'Where the claim comes from the condition of property the province owns, occupies or controls (a provincial building, park or highway, for example), notice of the claim must be served on the Crown no later than 10 days after the event. Crown Liability and Proceedings Act, 2019, s. 18(4).',risk:'Lawsuit is a nullity without it'});
+    c.push({id:'crownproperty',kind:'legal',days:10,from:'incident',title:'If it involves Ontario government property, give notice within 10 days',detail:'Where the claim comes from the condition of property the province owns, occupies or controls (a provincial government building or park, for example), notice of the claim must be served on the Crown no later than 10 days after the event. Crown Liability and Proceedings Act, 2019, s. 18(4).',risk:'Lawsuit is a nullity without it'});
     c.push({id:'crown',kind:'legal',from:'crown',title:'Serve notice of claim on the Ontario government before suing',detail:'No lawsuit for damages can be started against the provincial Crown until at least 60 days after notice is served, and a lawsuit started without notice is a nullity. The date shown is the latest day to serve it: the end of the two-year limitation period. If the 60 days then run past that date, the limitation period is extended to seven days after they end. Serving early is far safer. Crown Liability and Proceedings Act, 2019, s. 18(1), (3) and (6).',risk:'Lawsuit is a nullity without it'});
   }
   return c;
@@ -112,7 +112,7 @@ export default function ClockCheck(){
         </div>
         <div className="cc-checks">
           {s==='property'&&<label><input type="checkbox" checked={municipal} onChange={e=>setMunicipal(e.target.checked)}/> A municipality may be responsible (water main, sewer, road, city tree or city crew)</label>}
-          <label><input type="checkbox" checked={crown} onChange={e=>setCrown(e.target.checked)}/> The Ontario government may be responsible (for example, a provincial highway)</label>
+          <label><input type="checkbox" checked={crown} onChange={e=>setCrown(e.target.checked)}/> The Ontario government may be responsible (for example, a provincial government building)</label>
           {s!=='property'&&<label><input type="checkbox" checked={minor} onChange={e=>setMinor(e.target.checked)}/> The injured person is under 18 or unable to manage their own affairs</label>}
         </div>
       </li>}
