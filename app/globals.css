@@ -704,3 +704,5 @@ a.seen-tile:hover{border-color:var(--pink);transform:translateY(-2px);box-shadow
 @media (max-width:540px){.cc-options{grid-template-columns:1fr}.cc-field input{min-width:0;width:100%}.cc-field{width:100%}.cc-promo{padding:20px}}
 @media print{header.site,nav,footer,.cc-steps,.cc-actions,.cc-next,.cc-promo,.page-intro{display:none!important}.cc-item{break-inside:avoid}}
 .cc-item,.cc-step{max-width:none}
+
+.foot-address{font-style:normal;color:var(--band-mute);padding:4px 0;font-weight:500;line-height:1.5;max-width:22ch}
