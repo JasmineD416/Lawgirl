@@ -706,3 +706,12 @@ a.seen-tile:hover{border-color:var(--pink);transform:translateY(-2px);box-shadow
 .cc-item,.cc-step{max-width:none}
 
 .foot-address{font-style:normal;color:var(--band-mute);padding:4px 0;font-weight:500;line-height:1.5;max-width:22ch}
+
+.lesson-body h3{margin:2rem 0 .6rem}.lesson-body h4{margin:1.4rem 0 .4rem}.lesson-body ul{margin:0 0 1.2rem 1.2rem}.lesson-body li{max-width:none;margin:.35rem 0}
+.lesson-table{overflow-x:auto;margin:1.2rem 0}.lesson-table table{border-collapse:collapse;width:100%;font-size:.9rem}.lesson-table th{background:var(--chrome-black,#1a1a1a);color:#fff;text-align:left;padding:10px;font-size:.72rem;letter-spacing:.08em}.lesson-table td{border-bottom:1px solid rgba(0,0,0,.12);padding:10px;vertical-align:top}
+.lesson-checks{margin-top:2.4rem;border-top:2px solid #FF7DBE;padding-top:1.2rem}.lesson-checks details{border-bottom:1px solid rgba(0,0,0,.12);padding:.8rem 0}.lesson-checks summary{cursor:pointer;font-weight:600;list-style:none}.lesson-checks summary span{color:#d6247a;margin-right:4px}.lesson-checks details p{margin:.6rem 0 0}
+.sample-card{border:2px solid #FF7DBE;padding:22px;margin:1.6rem 0}.sample-card h3{margin:.3rem 0 .4rem}.free-tag{color:#d6247a;font-style:normal;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;margin-left:6px}
+.price-student{font-size:.92rem}.student-check{display:flex;gap:8px;align-items:flex-start;font-size:.9rem;margin:.8rem 0}.student-inst{display:flex;flex-direction:column;gap:4px;font-size:.85rem;margin-bottom:.8rem}.student-inst input{padding:8px;border:1px solid rgba(0,0,0,.25)}
+.bundle-note{border-top:1px solid rgba(0,0,0,.12);margin-top:1rem;padding-top:.8rem;font-size:.92rem}
+.price-band{display:grid;grid-template-columns:1fr 2fr;gap:24px;border:2px solid #FF7DBE;padding:26px;margin:30px 0}.price-band ul{margin:0;padding:0;list-style:none}.price-band li{max-width:none;padding:6px 0;border-bottom:1px solid rgba(0,0,0,.08)}.price-band b{display:inline-block;min-width:120px;color:#d6247a}
+@media(max-width:700px){.price-band{grid-template-columns:1fr}.price-band b{display:block}}
