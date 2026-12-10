@@ -1,0 +1,5 @@
+import modules from './law-school-modules.json';
+// Paid Law School content (modules 2 to 10). Server-only: never import this from a client component.
+const codes:Record<string,string>={'civil-procedure-101':'cp101','personal-injury-201':'pi201','property-damage-law':'pd201','opening-a-law-firm':'firm301','cross-border-private-lending':'xb401'};
+export const courseFileKey=(slug:string,n:number,kind:'lowdown'|'apply')=>codes[slug]?codes[slug]+'-m'+String(n).padStart(2,'0')+'-'+kind:'';
+export function withPaidContent(courses:any[]){for(const c of courses){const m=(modules as any)[c.slug];if(!m||c.access!=='paid')continue;c.lessons=c.lessons.map((l:any,i:number)=>{const x=m[i];if(!x||l.free)return l;const {paragraphs,...rest}=l;const file=(kind:string)=>'/api/courses/file?course='+c.slug+'&module='+(i+1)+'&kind='+kind;return {...rest,intro:x.intro||l.intro,blocks:x.blocks,checks:x.checks,precedents:x.precedents,lowdown:file('lowdown'),apply:file('apply'),question:'Finished reading and worked through the knowledge check?',options:['Yes, mark this module complete','Not yet'],correctIndex:0}})}return courses}

@@ -715,3 +715,5 @@ a.seen-tile:hover{border-color:var(--pink);transform:translateY(-2px);box-shadow
 .bundle-note{border-top:1px solid rgba(0,0,0,.12);margin-top:1rem;padding-top:.8rem;font-size:.92rem}
 .price-band{display:grid;grid-template-columns:1fr 2fr;gap:24px;border:2px solid #FF7DBE;padding:26px;margin:30px 0}.price-band ul{margin:0;padding:0;list-style:none}.price-band li{max-width:none;padding:6px 0;border-bottom:1px solid rgba(0,0,0,.08)}.price-band b{display:inline-block;min-width:120px;color:#d6247a}
 @media(max-width:700px){.price-band{grid-template-columns:1fr}.price-band b{display:block}}
+
+.lesson-files{display:flex;flex-wrap:wrap;gap:18px;margin:0 0 1.4rem}.lesson-precedents{margin-top:2rem;padding:16px 20px;background:rgba(255,125,190,.08)}.lesson-precedents ul{margin:.4rem 0 0 1.1rem}.lesson-precedents li{max-width:none}
