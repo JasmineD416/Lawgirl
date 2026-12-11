@@ -15,7 +15,7 @@ export const scenarios:{key:Scenario,title:string,hint:string}[]=[
 ];
 
 const LIMIT:Clock={id:'limit',kind:'legal',years:2,from:'incident',title:'Start a lawsuit (issue a statement of claim)',detail:'The basic limitation period is generally two years from the day you knew, or ought to have known, about the claim. The date shown assumes that was the day it happened.',risk:'Usually ends the claim if missed'};
-const EVIDENCE:Clock={id:'evidence',kind:'practical',days:30,from:'incident',title:'Ask for camera footage and preserve the evidence',detail:'Not a legal deadline, a practical one. Security and dashcam systems often record over footage on a roughly thirty-day cycle. Send a written preservation request and take photographs on day one.'};
+const EVIDENCE:Clock={id:'evidence',kind:'practical',days:30,from:'incident',title:'Ask for camera footage and preserve the evidence',detail:'This is not a legal deadline but a practical one. Security and dashcam systems often record over footage on a roughly thirty-day cycle. Send a written preservation request and take photographs on day one.'};
 
 function clocksFor(s:Scenario,o:{crown:boolean,municipal:boolean,denial:boolean}):Clock[]{
   const c:Clock[]=[];
@@ -34,7 +34,7 @@ function clocksFor(s:Scenario,o:{crown:boolean,municipal:boolean,denial:boolean}
     c.push({...LIMIT,detail:LIMIT.detail+' Identifying every occupier is part of this clock, not a task for after it.'});
   }
   if(s==='municipal'){
-    c.push({id:'clerk',kind:'legal',days:10,from:'incident',title:'Give written notice to the municipal clerk',detail:'For an injury caused by a municipal road or sidewalk in disrepair. It is the shortest clock an injured person faces. Describe the date, time and exact location.',risk:'Can bar the claim, absent a reasonable excuse'});
+    c.push({id:'clerk',kind:'legal',days:10,from:'incident',title:'Give written notice to the municipal clerk',detail:'This notice applies to an injury caused by a municipal road or sidewalk in disrepair. It is the shortest clock an injured person faces. Describe the date, time and exact location.',risk:'Can bar the claim, absent a reasonable excuse'});
     c.push(EVIDENCE);
     c.push(LIMIT);
   }
@@ -45,12 +45,12 @@ function clocksFor(s:Scenario,o:{crown:boolean,municipal:boolean,denial:boolean}
   if(s==='property'){
     c.push({id:'photos',kind:'practical',days:0,from:'incident',title:'Photograph and video the damage before anything is touched',detail:'The damaged property is the evidence, and the people who arrive first are paid to remove it. Take wide shots, then close-ups, then the cause if you can see it.'});
     c.push({id:'report',kind:'legal',days:0,from:'incident',title:'Report the loss to your insurer in writing',detail:'Reporting is not the same as claiming. Report even where somebody else is plainly at fault.',risk:'A condition of most policies'});
-    if(o.municipal)c.push({id:'municipal',kind:'legal',days:10,from:'incident',title:'Give written notice to the municipality',detail:'Where a water main, sewer, road, city tree or city crew may be responsible. Notice commits you to nothing and is missed more often in property claims than in injury claims.',risk:'Can bar the claim against the municipality'});
+    if(o.municipal)c.push({id:'municipal',kind:'legal',days:10,from:'incident',title:'Give written notice to the municipality',detail:'This notice applies where a water main, sewer, road, city tree or city crew may be responsible. Notice commits you to nothing and is missed more often in property claims than in injury claims.',risk:'Can bar the claim against the municipality'});
     c.push({id:'inventory',kind:'practical',label:'Within days',title:'Make an inventory before anything goes in the bin',detail:'The inventory is your contents claim. Keep the part that failed: it may support a separate claim against a manufacturer or installer.'});
-    c.push({id:'proof',kind:'legal',label:'Promptly',title:'Deliver your sworn proof of loss',detail:'Generally a condition you must meet before suing your insurer. Delivering it early shortens the dead time at the front of the limitation period. Do not guess in a sworn document.'});
-    c.push({id:'warn18',kind:'practical',months:18,from:'incident',title:'First warning date: decide whether to sue',detail:'Set on the day the file opens, far enough ahead to issue a claim calmly rather than in a panic.'});
+    c.push({id:'proof',kind:'legal',label:'Promptly',title:'Deliver your sworn proof of loss',detail:'This is generally a condition you must meet before suing your insurer. Delivering it early shortens the dead time at the front of the limitation period. Do not guess in a sworn document.'});
+    c.push({id:'warn18',kind:'practical',months:18,from:'incident',title:'First warning date: decide whether to sue',detail:'Set this date on the day the file opens, far enough ahead to issue a claim calmly rather than in a panic.'});
     c.push({id:'warn21',kind:'practical',months:21,from:'incident',title:'Final warning date: issue if it is not resolved',detail:'Negotiations, interim payments and appraisal do not stop the limitation period. If this date arrives, issue the claim.'});
-    c.push({id:'sueinsurer',kind:'legal',years:2,from:'incident',title:'Sue your insurer',detail:'Generally two years from the loss, not from a denial. Some business or landlord policies may shorten this to one year, and a policy waiting period can shrink the usable window.',risk:'Usually ends the claim if missed'});
+    c.push({id:'sueinsurer',kind:'legal',years:2,from:'incident',title:'Sue your insurer',detail:'The period is generally two years from the loss, not from a denial. Some business or landlord policies may shorten this to one year, and a policy waiting period can shrink the usable window.',risk:'Usually ends the claim if missed'});
   }
   if(s==='death'){
     c.push({id:'trustee',kind:'legal',years:2,from:'incident',title:'Start a claim for the injuries of the person who died',detail:'Under the Trustee Act this clock runs from the date of death, with no discoverability rule to extend it.',risk:'Ends the claim if missed'});
@@ -96,7 +96,7 @@ export default function ClockCheck(){
   const passed=dated.filter(r=>r.kind==='legal'&&diff(r.due!)<0);
   const dateLabel=s==='death'?'Date of death':s==='property'?'Date the damage happened or was found':'Date it happened';
   function ics(){
-    const ev=dated.filter(r=>diff(r.due!)>=0).map(r=>['BEGIN:VEVENT','UID:'+r.id+'-'+ymd(r.due!)+'@lawgirl.ca','DTSTAMP:'+ymd(new Date())+'T000000Z','DTSTART;VALUE=DATE:'+ymd(r.due!),'DTEND;VALUE=DATE:'+ymd(addDays(r.due!,1)),'SUMMARY:'+r.title.replace(/[,;]/g,' '),'DESCRIPTION:'+(r.detail+' Education only, not legal advice. Verify with a lawyer.').replace(/[,;]/g,' '),'BEGIN:VALARM','TRIGGER:-P7D','ACTION:DISPLAY','DESCRIPTION:Deadline in 7 days','END:VALARM','END:VEVENT'].join('\r\n'));
+    const ev=dated.filter(r=>diff(r.due!)>=0).map(r=>['BEGIN:VEVENT','UID:'+r.id+'-'+ymd(r.due!)+'@lawgirl.ca','DTSTAMP:'+ymd(new Date())+'T000000Z','DTSTART;VALUE=DATE:'+ymd(r.due!),'DTEND;VALUE=DATE:'+ymd(addDays(r.due!,1)),'SUMMARY:'+r.title.replace(/[,;]/g,' '),'DESCRIPTION:'+(r.detail+' This is education only, not legal advice. Verify with a lawyer.').replace(/[,;]/g,' '),'BEGIN:VALARM','TRIGGER:-P7D','ACTION:DISPLAY','DESCRIPTION:Deadline in 7 days','END:VALARM','END:VEVENT'].join('\r\n'));
     const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Law Girl//Clock Check//EN',...ev,'END:VCALENDAR'].join('\r\n');
     const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/calendar'}));a.download='law-girl-clock-check.ics';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
   }
@@ -133,6 +133,6 @@ export default function ClockCheck(){
         <div><h3>Need advice on your own facts?</h3><p>Jasmine Daya &amp; Co. acts for injured people and property owners across Ontario.</p><a className="btn" href="https://jasminedayalaw.com/contact/" target="_blank" rel="noopener">Contact Jasmine Daya &amp; Co.</a></div>
       </div>
     </section>}
-    <p className="fine cc-fine">Legal education, not legal advice. No lawyer-client relationship is created by using this tool. It covers common Ontario deadlines as at 19 September 2026 (the Ontario government notice rules were checked against the Crown Liability and Proceedings Act, 2019 as consolidated to 27 November 2026) and is not a complete list: your situation may involve other notices, shorter policy periods or a later start date. Every period must be verified against the current legislation, and your policy, before you rely on it. Nothing you enter is sent or stored; the dates are worked out in your browser.</p>
+    <p className="fine cc-fine">This is legal education, not legal advice, and using this tool creates no lawyer-client relationship. It covers common Ontario deadlines as at 19 September 2026 (the Ontario government notice rules were checked against the Crown Liability and Proceedings Act, 2019 as consolidated to 27 November 2026) and is not a complete list: your situation may involve other notices, shorter policy periods or a later start date. Every period must be verified against the current legislation, and your policy, before you rely on it. Nothing you enter is sent or stored; the dates are worked out in your browser.</p>
   </div>;
 }

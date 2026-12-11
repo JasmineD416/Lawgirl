@@ -1,26 +1,26 @@
 {
  "civil-procedure-101": {
   "module": "Before You Sue: The Clocks You Cannot Stop",
-  "intro": "The written module. Reading time: about 9 minutes.",
+  "intro": "This is the written module. Reading time is about 9 minutes.",
   "lowdown": "/law-school/cp101-m01-lowdown.pdf",
   "blocks": [
    {
-    "p": "A woman came to see me fourteen months after she fell. Plaza parking lot, February, black ice under fresh snow, a shattered wrist and two surgeries. She had photographs. She had the ambulance call report. She had a witness who had stopped to help her and written down her number."
+    "p": "A woman came to see me fourteen months after she fell. She had fallen in a plaza parking lot in February, on black ice under fresh snow, and ended up with a shattered wrist and two surgeries. She had photographs. She had the ambulance call report. She had a witness who had stopped to help her and written down her number."
    },
    {
     "p": "She also had a very reasonable belief that she had plenty of time, because everyone knows you get two years to sue in Ontario."
    },
    {
-    "p": "She did not have a case. Not because the plaza was careful, and not because two years had passed, it hadn’t. She lost the claim because of a notice period she had never heard of that expired sixty days after she hit the ground, while she was still in a cast."
+    "p": "She did not have a case, and not because the plaza was careful or because two years had passed (they hadn’t). She lost the claim because of a notice period she had never heard of that expired sixty days after she hit the ground, while she was still in a cast."
    },
    {
-    "p": "That is what this module is about. Not one clock. Several, running at different speeds, some of them measured in days. Miss the wrong one and the merits of your case stop mattering entirely."
+    "p": "That is what this module is about. There is not one clock. There are several, running at different speeds, some of them measured in days. Miss the wrong one and the merits of your case stop mattering entirely."
    },
    {
     "h": "The rule everyone knows"
    },
    {
-    "p": "Section 4 of the Limitations Act, 2002 says a proceeding shall not be commenced after the second anniversary of the day on which the claim was discovered. Two years. That is the basic limitation period, and for most ordinary claims it is the operative deadline."
+    "p": "Section 4 of the Limitations Act, 2002 says a proceeding shall not be commenced after the second anniversary of the day on which the claim was discovered. The period is two years. That is the basic limitation period, and for most ordinary claims it is the operative deadline."
    },
    {
     "p": "Two things about that sentence do a lot of work, and both get missed."
@@ -69,31 +69,31 @@
       "Injury from snow or ice on someone’s premises",
       "60 days from the injury, written notice by registered mail or personal service on an occupier and/or the snow-removal contractor",
       "Occupiers’ Liability Act, s. 6.1",
-      "Claim barred, unless death, or a judge finds reasonable excuse and no prejudice"
+      "The claim is barred, unless there is a death or a judge finds reasonable excuse and no prejudice"
      ],
      [
       "Injury from a municipality’s failure to keep a road or sidewalk in repair",
       "10 days from the injury, written notice to the municipal clerk",
       "Municipal Act, 2001, s. 44(10); City of Toronto Act, 2006, s. 42",
-      "Claim barred, unless reasonable excuse and no prejudice to the municipality"
+      "The claim is barred, unless there is a reasonable excuse and no prejudice to the municipality"
      ],
      [
       "Automobile tort claim against the at-fault driver",
       "120 days from the incident, written notice of intention to sue",
       "Insurance Act, s. 258.3",
-      "Generally goes to costs rather than killing the claim, but do not test it"
+      "It generally goes to costs rather than killing the claim, but do not test it"
      ],
      [
       "Any claim for damages against the provincial Crown",
       "Serve notice at least 60 days BEFORE starting the proceeding",
       "Crown Liability and Proceedings Act, 2019, s. 18",
-      "The proceeding is a nullity from the moment it is brought. No waiver, no estoppel"
+      "The proceeding is a nullity from the moment it is brought, with no waiver and no estoppel"
      ],
      [
       "Statutory accident benefits from your own auto insurer",
       "Notify within 7 days of the accident; return the completed application within 30 days of receiving the forms",
       "Statutory Accident Benefits Schedule",
-      "Benefits delayed or denied; a separate track from the tort claim, with its own deadlines"
+      "Benefits can be delayed or denied; this is a separate track from the tort claim, with its own deadlines"
      ]
     ]
    },
@@ -101,7 +101,7 @@
     "p": "Read the Crown row again. Section 18 is the one with no give in it at all: the notice is a precondition to suing, it has to go out sixty days ahead, and the Court of Appeal has rejected attempts to get around a missed notice through waiver or estoppel. If there is any chance the province, a ministry, or a Crown agency belongs in your claim, that notice goes out on day one, before you have decided whether you are suing them."
    },
    {
-    "p": "The pattern worth internalising: the shorter the notice period, the more likely it is that nobody outside the profession has heard of it. Sixty days for ice. Ten days for a sidewalk. Those are the two that end otherwise good claims."
+    "p": "The pattern worth internalising: the shorter the notice period, the more likely it is that nobody outside the profession has heard of it. It is sixty days for ice and ten days for a sidewalk. Those are the two that end otherwise good claims."
    },
    {
     "h": "The outer wall, and the people it doesn’t apply to"
@@ -114,10 +114,10 @@
    },
    {
     "ul": [
-     "Minors. Under section 6, the clock does not run while a person is under 18 and not represented by a litigation guardian. A child injured at seven generally has until two years after turning 18. This is why a childhood claim can surface a decade later and still be perfectly alive.",
-     "Incapable persons. Section 7 suspends the clock while a person is incapable of bringing a proceeding because of their physical, mental or psychological condition and is not represented by a litigation guardian.",
-     "Wilful concealment. The ultimate period does not run during any time the defendant wilfully concealed the fact that the injury, loss or damage occurred, or wilfully misled the claimant about its appropriateness as a subject of a proceeding.",
-     "Attempted resolution. Under section 11, if the parties have agreed to have an independent third party resolve or assist in resolving the claim, the clock does not run from the date of that agreement until it ends. Get that agreement in writing, an oral understanding that \"we’re mediating\" is not a limitations argument you want to be making."
+     "Minors are covered by section 6: the clock does not run while a person is under 18 and not represented by a litigation guardian. A child injured at seven generally has until two years after turning 18. This is why a childhood claim can surface a decade later and still be perfectly alive.",
+     "Incapable persons are covered by section 7, which suspends the clock while a person is incapable of bringing a proceeding because of their physical, mental or psychological condition and is not represented by a litigation guardian.",
+     "Wilful concealment also matters: the ultimate period does not run during any time the defendant wilfully concealed the fact that the injury, loss or damage occurred, or wilfully misled the claimant about its appropriateness as a subject of a proceeding.",
+     "Attempted resolution is covered by section 11. If the parties have agreed to have an independent third party resolve or assist in resolving the claim, the clock does not run from the date of that agreement until it ends. Get that agreement in writing, an oral understanding that \"we’re mediating\" is not a limitations argument you want to be making."
     ]
    },
    {
@@ -136,16 +136,16 @@
     "h": "How this is actually managed"
    },
    {
-    "p": "The professional answer is boring and it is the whole answer: the dates go in on day one, before anything else happens on the file. Not after the retainer is signed, not after you’ve reviewed the records, at intake."
+    "p": "The professional answer is boring and it is the whole answer: the dates go in on day one, before anything else happens on the file. Do not wait until the retainer is signed or you have reviewed the records; enter them at intake."
    },
    {
-    "p": "Three dates, every file, entered the day it opens:"
+    "p": "Enter three dates on every file, the day it opens:"
    },
    {
     "ul": [
      "The discovery date, with a one-paragraph note explaining why you say the claim was discovered then and not earlier. That note is your section 5 argument, written while the facts are fresh, and it is the single most valuable thing in the file if the date is ever contested.",
-     "Every applicable notice date, calculated from the incident, with the method of service specified. Registered mail or personal service where the statute requires it, an email does not satisfy section 6.1.",
-     "The limitation date, plus a working deadline set well before it. Sixty days ahead is a common practice: enough runway to draft, get instructions, and issue."
+     "Every applicable notice date, calculated from the incident, with the method of service specified. Use registered mail or personal service where the statute requires it; an email does not satisfy section 6.1.",
+     "The limitation date, plus a working deadline set well before it. Sixty days ahead is a common practice, and it gives enough runway to draft, get instructions, and issue."
     ]
    },
    {
@@ -171,7 +171,7 @@
     "p": "Two years is the headline, not the rule. The rule is that every claim has a set of dates attached to it, that some of them are counted in days, and that the ones counted in days are the ones nobody warns you about. Establish the dates first. Everything else in this course, the pleadings, the discoveries, the motions, the trial, assumes you got here in time."
    },
    {
-    "p": "Next module: what a statement of claim actually has to contain, and why most self-drafted ones get struck."
+    "p": "The next module covers what a statement of claim actually has to contain, and why most self-drafted ones get struck."
    },
    {
     "fine": "This module is legal education, not legal advice, and does not create a lawyer-client relationship. It describes Ontario law as at the date of publication. Limitation and notice periods are fact-specific and change. Anyone with a live claim should get advice on their own facts before relying on anything here."
@@ -196,15 +196,15 @@
    },
    {
     "q": "A client discovers in 2026 that a surveyor’s error in 2008 caused a boundary dispute. Section 5 discoverability is clearly satisfied in 2026. Is the claim alive?",
-    "a": "Probably not. Section 15 imposes an ultimate limitation period of 15 years from the day the act or omission took place, regardless of discovery, which expired in 2023. Check the exceptions before concluding: minority, incapacity, and wilful concealment of the injury or of the appropriateness of a proceeding all suspend the ultimate period."
+    "a": "It probably is not. Section 15 imposes an ultimate limitation period of 15 years from the day the act or omission took place, regardless of discovery, which expired in 2023. Check the exceptions before concluding: minority, incapacity, and wilful concealment of the injury or of the appropriateness of a proceeding all suspend the ultimate period."
    },
    {
     "q": "A child is injured at age 7. When does their limitation period expire?",
-    "a": "Generally two years after their 18th birthday. Under section 6 the clock does not run while the claimant is a minor and not represented by a litigation guardian. Note the corollary: appointing a litigation guardian starts the clock, so the appointment is a decision with limitations consequences."
+    "a": "It generally expires two years after their 18th birthday. Under section 6 the clock does not run while the claimant is a minor and not represented by a litigation guardian. Note the corollary: appointing a litigation guardian starts the clock, so the appointment is a decision with limitations consequences."
    },
    {
     "q": "The parties have been \"working it out\" with a mediator for eight months and the anniversary is next week. Does section 11 help?",
-    "a": "Only if there is an agreement that an independent third party will resolve the claim or assist in resolving it, and you can prove it. Section 11 suspends the running of time from the date of that agreement until it terminates. An informal course of discussions is a risky substitute for a signed agreement. Where there is any doubt, issue the claim and continue the mediation."
+    "a": "It helps only if there is an agreement that an independent third party will resolve the claim or assist in resolving it, and you can prove it. Section 11 suspends the running of time from the date of that agreement until it terminates. An informal course of discussions is a risky substitute for a signed agreement. Where there is any doubt, issue the claim and continue the mediation."
    },
    {
     "q": "Your file was commenced four years and ten months ago and is not set down for trial. What are your options?",
@@ -214,7 +214,7 @@
  },
  "personal-injury-201": {
   "module": "Two Claims, Not One",
-  "intro": "The written module. Reading time: about 9 minutes.",
+  "intro": "This is the written module. Reading time is about 9 minutes.",
   "lowdown": "/law-school/pi201-m01-lowdown.pdf",
   "blocks": [
    {
@@ -253,13 +253,13 @@
      ],
      [
       "Who decides a dispute",
-      "The Licence Appeal Tribunal. Not a court.",
+      "The Licence Appeal Tribunal decides disputes; it is not a court.",
       "The Superior Court of Justice."
      ],
      [
       "How fast",
       "Benefits should start flowing within weeks. Disputes take months.",
-      "Years. Two to five is ordinary."
+      "It takes years; two to five is ordinary."
      ],
      [
       "The deadline to start",
@@ -293,7 +293,7 @@
     "p": "You do not recover twice for the same loss. Amounts received or available through accident benefits are generally deducted from the corresponding head of damages in the tort claim. The tort defendant gets the benefit of what your own insurer paid."
    },
    {
-    "p": "Which has a consequence worth stating plainly: pursuing your benefits properly does not reduce your overall recovery, it shifts who pays for what. Failing to pursue them can reduce it, because a deduction may still be applied for benefits you were entitled to and did not claim."
+    "p": "That has a consequence worth stating plainly: pursuing your benefits properly does not reduce your overall recovery, it shifts who pays for what. Failing to pursue them can reduce it, because a deduction may still be applied for benefits you were entitled to and did not claim."
    },
    {
     "h3": "2. The same medical evidence serves both"
@@ -323,13 +323,13 @@
     "h": "Who can claim accident benefits"
    },
    {
-    "p": "Wider than people assume. If you were injured in an incident involving a car in Ontario, the benefits system is likely available to you, as a driver, a passenger, a pedestrian struck by a vehicle, or a cyclist. You do not need to own a car or hold a policy."
+    "p": "It is wider than people assume. If you were injured in an incident involving a car in Ontario, the benefits system is likely available to you, as a driver, a passenger, a pedestrian struck by a vehicle, or a cyclist. You do not need to own a car or hold a policy."
    },
    {
     "p": "Where you do not have your own policy, a set of priority rules determines which insurer responds, commonly a policy in your household, then the vehicle’s insurer, and ultimately a fund of last resort. The practical instruction for an injured person is simply: apply, even if you are not sure which company it should be. Sorting out priority is the insurers’ problem. Missing the deadline while you work it out is yours."
    },
    {
-    "p": "One serious caution as of 2026: which benefits are available now depends on what was purchased. Module 2 is entirely about that change, and it is the module to read next."
+    "p": "There is one serious caution as of 2026: which benefits are available now depends on what was purchased. Module 2 is entirely about that change, and it is the module to read next."
    },
    {
     "h": "If this happened to you"
@@ -347,10 +347,10 @@
     "h": "What to take away"
    },
    {
-    "p": "Two claims. One against your own insurer for treatment and income, where fault is irrelevant and the Licence Appeal Tribunal decides disputes. One against the at-fault driver for pain, suffering and losses, where fault is everything and a court decides. They interact, benefits are deducted from the tort claim, the medical record serves both, but they are not the same case and they are not on the same clock."
+    "p": "There are two claims. One is against your own insurer for treatment and income, where fault is irrelevant and the Licence Appeal Tribunal decides disputes. The other is against the at-fault driver for pain, suffering and losses, where fault is everything and a court decides. They interact, benefits are deducted from the tort claim, the medical record serves both, but they are not the same case and they are not on the same clock."
    },
    {
-    "p": "Next module: what changed on 1 July 2026, and why the benefits half of this picture may look very different from what you expect."
+    "p": "The next module covers what changed on 1 July 2026, and why the benefits half of this picture may look very different from what you expect."
    },
    {
     "fine": "This module is legal education, not legal advice, and does not create a lawyer-client relationship. It describes Ontario law as at the date of publication. Accident benefits, deductibles and thresholds change, and several changed in 2026. Anyone with a live claim should get advice on their own facts before relying on anything here."
@@ -359,7 +359,7 @@
   "checks": [
    {
     "q": "A new client was rear-ended. She asks whether she should \"sue right away.\" What do you explain first?",
-    "a": "That there are two claims, and the urgent one is not the lawsuit. The accident benefits claim against her own insurer has a seven-day notification requirement and a thirty-day application deadline, and it is what funds treatment. The tort action against the at-fault driver has a two-year limitation period and will take years to resolve. Deal with the benefits track this week; the tort claim is a decision for the coming months."
+    "a": "Explain that there are two claims, and the urgent one is not the lawsuit. The accident benefits claim against her own insurer has a seven-day notification requirement and a thirty-day application deadline, and it is what funds treatment. The tort action against the at-fault driver has a two-year limitation period and will take years to resolve. Deal with the benefits track this week; the tort claim is a decision for the coming months."
    },
    {
     "q": "Your client was 50% at fault for the collision. Does she have an accident benefits claim?",
@@ -367,7 +367,7 @@
    },
    {
     "q": "A client says he does not want to \"bother\" claiming benefits because he intends to sue the other driver for everything. What is wrong with that plan?",
-    "a": "Two things. Practically, the tort claim will not pay him anything for years, while benefits could fund treatment now. Legally, amounts received or available through accident benefits are generally deducted from the corresponding head of tort damages, so failing to pursue benefits he was entitled to may reduce the tort recovery anyway, without him having received the benefits. Claiming properly changes who pays, not how much he ends up with."
+    "a": "There are two problems. Practically, the tort claim will not pay him anything for years, while benefits could fund treatment now. Legally, amounts received or available through accident benefits are generally deducted from the corresponding head of tort damages, so failing to pursue benefits he was entitled to may reduce the tort recovery anyway, without him having received the benefits. Claiming properly changes who pays, not how much he ends up with."
    },
    {
     "q": "Your client was a pedestrian struck in a crosswalk. She has never owned a car. Can she claim accident benefits?",
@@ -379,11 +379,11 @@
    },
    {
     "q": "A client slipped on ice in a supermarket parking lot. Which track applies?",
-    "a": "Only the tort track, occupiers’ liability. There are no accident benefits because no automobile is involved, so nothing funds treatment while the claim runs. Still, the statutory threshold and deductible that apply to auto pain-and-suffering awards do not apply either. Note the sixty-day notice requirement for snow and ice claims (Module 7), a far shorter clock than anything on the auto side."
+    "a": "Only the tort track applies, under occupiers’ liability. There are no accident benefits because no automobile is involved, so nothing funds treatment while the claim runs. Still, the statutory threshold and deductible that apply to auto pain-and-suffering awards do not apply either. Note the sixty-day notice requirement for snow and ice claims (Module 7), a far shorter clock than anything on the auto side."
    },
    {
     "q": "Your client asks why she has to attend an assessment for her own insurer when she is already seeing her own doctor. How do you frame it?",
-    "a": "As the two serve different functions. Her treating practitioners create a contemporaneous clinical record made for the purpose of treating her. An insurer examination is arranged by the company deciding whether to fund a benefit. Both end up in the same file and both get read by both sides, so the practical instruction is accuracy and consistency, not strategy. Module 8 covers this properly."
+    "a": "Explain that the two serve different functions. Her treating practitioners create a contemporaneous clinical record made for the purpose of treating her. An insurer examination is arranged by the company deciding whether to fund a benefit. Both end up in the same file and both get read by both sides, so the practical instruction is accuracy and consistency, not strategy. Module 8 covers this properly."
    },
    {
     "q": "What are the four questions to answer on any new personal injury file in the first week?",
@@ -393,20 +393,20 @@
  },
  "property-damage-law": {
   "module": "Three Routes, One Puddle",
-  "intro": "The written module. Reading time: about 9 minutes.",
+  "intro": "This is the written module. Reading time is about 9 minutes.",
   "lowdown": "/law-school/pd201-m01-lowdown.pdf",
   "blocks": [
    {
-    "p": "Four inches of water in a finished basement."
+    "p": "There are four inches of water in a finished basement."
    },
    {
-    "p": "The drywall is soaked to the height of a hand. The laminate has lifted. A box of photographs that were never scanned is sitting in it. Three houses on the same street, all flooded the same week, all looking identical from the bottom of the stairs."
+    "p": "The drywall is soaked to the height of a hand. The laminate has lifted. A box of photographs that were never scanned is sitting in it. Three houses on the same street were all flooded the same week, and all of them look identical from the bottom of the stairs."
    },
    {
     "p": "In the first house the water came from a burst supply line behind a washing machine. In the second it came up through the floor drain during a storm. In the third it came from the neighbour’s contractor, who cut a service line while trenching for a pool."
    },
    {
-    "p": "Three identical losses. Three different legal routes. Different deadlines, different proof, different people responsible, and in one of them the homeowner may have no claim at all. Which route applies is decided by where the water came from, not by what the basement looks like."
+    "p": "There are three identical losses and three different legal routes, with different deadlines, different proof and different people responsible, and in one of them the homeowner may have no claim at all. Which route applies is decided by where the water came from, not by what the basement looks like."
    },
    {
     "p": "This module is the map. Everything else in the stream sits inside it."
@@ -415,7 +415,7 @@
     "h": "Route one, your own policy"
    },
    {
-    "p": "A first-party claim: you against your own insurer, on a contract you signed and probably have not read."
+    "p": "This is a first-party claim: you against your own insurer, on a contract you signed and probably have not read."
    },
    {
     "p": "This is the route most property losses travel, and it has three features worth fixing in mind at the outset."
@@ -434,7 +434,7 @@
     "h": "Route two, somebody else did it"
    },
    {
-    "p": "A tort claim against the person who caused the damage. Negligence, nuisance, trespass, or strict liability for something escaping from their land."
+    "p": "This is a tort claim against the person who caused the damage. It may be framed in negligence, nuisance, trespass, or strict liability for something escaping from their land."
    },
    {
     "p": "Here fault matters, because fault is the whole claim. The practical difficulty is different: you are not arguing with an insurer about wording, you are proving that a specific person did a specific thing that caused specific damage, frequently against someone you have to keep living beside."
@@ -443,7 +443,7 @@
     "p": "The contractor who cut the service line is this route. So is the neighbour whose tree came down on the garage, the tenant who left the tap running, and the municipality whose water main failed."
    },
    {
-    "p": "Module 9 covers this properly. Two things to flag now."
+    "p": "Module 9 covers this properly. There are two things to flag now."
    },
    {
     "ul": [
@@ -467,11 +467,11 @@
     "h": "The two questions that decide the route"
    },
    {
-    "p": "On any property loss, before anything else:"
+    "p": "On any property loss, ask these two questions before anything else:"
    },
    {
     "ul": [
-     "What caused the damage? Not what the damage is, what caused it. Water in a basement is not a cause. \"A supply line failed\", \"the municipal sewer surcharged\", \"surface water entered at grade\", \"a contractor severed a line\" are causes, and they travel different routes with different outcomes.",
+     "What caused the damage? The question is not what the damage is but what caused it. Water in a basement is not a cause. \"A supply line failed\", \"the municipal sewer surcharged\", \"surface water entered at grade\", \"a contractor severed a line\" are causes, and they travel different routes with different outcomes.",
      "Is that cause excluded? Property policies are written as a broad grant of coverage cut back by a list of exclusions, several of which have exceptions that put the coverage back. The answer is in the wording, and the wording differs between insurers."
     ]
    },
@@ -521,7 +521,7 @@
     "h": "Where the money actually comes from"
    },
    {
-    "p": "A short note on economics, because it shapes everything about how these files are run."
+    "p": "Here is a short note on economics, because it shapes everything about how these files are run."
    },
    {
     "p": "Most property damage claims are worth less than the cost of litigating them properly. A flooded basement is a serious event in a household and a small claim in a courthouse. That produces three consequences the stream returns to:"
@@ -550,13 +550,13 @@
     "h": "What to take away"
    },
    {
-    "p": "Three routes: your own policy, somebody else’s fault, and the statutory hybrid for vehicles. The route is chosen by the cause of the damage, not by what the damage looks like, and the cause is a question of fact that nobody else gets to decide for you. The routes run at the same time rather than as alternatives, and your insurer may take route two in your name whether you wanted that or not."
+    "p": "There are three routes: your own policy, somebody else’s fault, and the statutory hybrid for vehicles. The route is chosen by the cause of the damage, not by what the damage looks like, and the cause is a question of fact that nobody else gets to decide for you. The routes run at the same time rather than as alternatives, and your insurer may take route two in your name whether you wanted that or not."
    },
    {
-    "p": "The discipline that prevents most of what goes wrong: report early, photograph before the clean-up, and diarise from the date of the loss."
+    "p": "The discipline that prevents most of what goes wrong is this: report early, photograph before the clean-up, and diarise from the date of the loss."
    },
    {
-    "p": "Next module: the one everyone should watch before anything happens, the vehicle coverage you can now decline, and what declining it actually costs."
+    "p": "The next module is the one everyone should watch before anything happens. It covers the vehicle coverage you can now decline and what declining it actually costs."
    },
    {
     "fine": "This module is legal education, not legal advice, and does not create a lawyer-client relationship. It describes Ontario law as at the date of publication. Insurance policies differ, and the answer on any given loss depends on the wording of the policy in force and on the cause of the damage. Anyone facing a property loss should get advice on their own facts, and should note that the deadline in Module 3 is shorter than most people assume."
@@ -577,19 +577,19 @@
    },
    {
     "q": "Explain subrogation to a client who says she does not want to sue her neighbour.",
-    "a": "That if her insurer pays her claim, the insurer generally acquires the right to pursue whoever caused the loss, and does so in her name, without needing her agreement. It is a term of the contract, not a decision anyone is making about her neighbour. What she can control is whether she finds out now or finds out when a statement of claim arrives with her name on it. Where the relationship genuinely matters, that conversation should also cover what she can and cannot say to the neighbour in the meantime, and it should happen at the first meeting."
+    "a": "Tell her that if her insurer pays her claim, the insurer generally acquires the right to pursue whoever caused the loss, and does so in her name, without needing her agreement. It is a term of the contract, not a decision anyone is making about her neighbour. What she can control is whether she finds out now or finds out when a statement of claim arrives with her name on it. Where the relationship genuinely matters, that conversation should also cover what she can and cannot say to the neighbour in the meantime, and it should happen at the first meeting."
    },
    {
     "q": "Why is vehicle damage treated separately from everything else in this stream?",
-    "a": "As the legislature redirected it. Where a vehicle is damaged in Ontario by another insured vehicle and the owner is not at fault, the owner’s own insurer pays, and the tort claim against the at-fault driver is abolished by statute. It is not a choice between two routes, there is only one. That structure matters enormously now that the coverage can be declined, which is Module 2."
+    "a": "It is treated separately because the legislature redirected it. Where a vehicle is damaged in Ontario by another insured vehicle and the owner is not at fault, the owner’s own insurer pays, and the tort claim against the at-fault driver is abolished by statute. It is not a choice between two routes, there is only one. That structure matters enormously now that the coverage can be declined, which is Module 2."
    },
    {
     "q": "A municipal water main failed and flooded a client’s building. What is urgent?",
-    "a": "Notice. A short municipal notice period applies, the same clock that appears in Personal Injury 201 Module 7, measured in days rather than months, and it is missed in property cases as often as in injury cases, because nobody thinks of a flood as the kind of event that has a ten-day deadline. Serve notice this week, in writing, before deciding anything about a claim, and report to the first-party insurer in parallel."
+    "a": "Notice is urgent. A short municipal notice period applies, the same clock that appears in Personal Injury 201 Module 7, measured in days rather than months, and it is missed in property cases as often as in injury cases, because nobody thinks of a flood as the kind of event that has a ten-day deadline. Serve notice this week, in writing, before deciding anything about a claim, and report to the first-party insurer in parallel."
    },
    {
     "q": "Why does the economics of property damage work change how these files are run?",
-    "a": "As most of these claims are worth less than the cost of litigating them properly. That makes Small Claims Court the natural forum for a large share of the work rather than a lesser venue; it makes the first-party insurance route the only economically sensible one on most files, which is why the limitation period in Module 3 is so consequential; and it means most claimants will never retain counsel, so the practical value of the knowledge itself is unusually high."
+    "a": "It changes how files are run because most of these claims are worth less than the cost of litigating them properly. That makes Small Claims Court the natural forum for a large share of the work rather than a lesser venue; it makes the first-party insurance route the only economically sensible one on most files, which is why the limitation period in Module 3 is so consequential; and it means most claimants will never retain counsel, so the practical value of the knowledge itself is unusually high."
    },
    {
     "q": "A client asks whether reporting a loss to her insurer will raise her premium, and says she would rather wait and see how bad it is.",
@@ -599,7 +599,7 @@
  },
  "opening-a-law-firm": {
   "module": "Before You Open",
-  "intro": "The written module. Reading time: about 11 minutes.",
+  "intro": "This is the written module. Reading time is about 11 minutes.",
   "lowdown": "/law-school/firm301-m01-lowdown.pdf",
   "blocks": [
    {
@@ -609,7 +609,7 @@
     "p": "The first had eleven months of household and practice expenses in the bank, three clients who had said yes in writing, a bookkeeper engaged before the first invoice, and a spreadsheet she had shown to somebody who was willing to argue with it."
    },
    {
-    "p": "The second was the better lawyer. Better relationships, a deeper practice, genuinely well liked by the clients he had served for nine years. His plan was to open, tell people he had opened, and see what came in."
+    "p": "The second was the better lawyer. He had better relationships and a deeper practice, and he was genuinely well liked by the clients he had served for nine years. His plan was to open, tell people he had opened, and see what came in."
    },
    {
     "p": "Fourteen months later she is hiring and he is back at a firm."
@@ -646,12 +646,12 @@
      [
       "Bookkeeping",
       "Fixed",
-      "The cost people try to avoid, and should not. Module 4 explains why. A competent bookkeeper who understands By-Law 9 costs less than one discipline proceeding by several orders of magnitude."
+      "It is the cost people try to avoid, and they should not. Module 4 explains why. A competent bookkeeper who understands By-Law 9 costs less than one discipline proceeding by several orders of magnitude."
      ],
      [
       "Practice management software and technology",
       "Fixed",
-      "Priced per user per month, which looks trivial and compounds. Also the least examined recurring cost in most small firms."
+      "Priced per user per month, which looks trivial and compounds. It is also the least examined recurring cost in most small firms."
      ],
      [
       "Premises",
@@ -661,7 +661,7 @@
      [
       "Banking and trust account charges",
       "Fixed",
-      "Small, and they require an institution that will provide what By-Law 9 requires, which is a question to ask before opening the account, not after."
+      "The charges are small, and they require an institution that will provide what By-Law 9 requires, which is a question to ask before opening the account, not after."
      ],
      [
       "Continuing professional development",
@@ -676,7 +676,7 @@
      [
       "People",
       "Variable at first, fixed very quickly",
-      "The first hire converts a flexible cost base into an obligation to somebody’s household. Module 9."
+      "The first hire converts a flexible cost base into an obligation to somebody’s household. Module 9 covers this."
      ]
     ]
    },
@@ -709,13 +709,13 @@
     "p": "A client who says they will follow you is expressing goodwill. A client who has said so in writing, after being told the fee, is a client. The distinction is not cynicism; it is that people are sincere and circumstances intervene. The general counsel who meant it is overruled by procurement. The individual who meant it has a matter that settles before you open. The referral source who meant it forgets, because you are no longer in front of them every week."
    },
    {
-    "p": "Three practical observations."
+    "p": "Here are three practical observations."
    },
    {
     "ul": [
      "Institutional clients usually cannot follow you, whatever anyone wants. Panel arrangements, procurement rules and volume requirements make a one-lawyer firm ineligible. Plan on the assumption that they cannot.",
      "Individual clients frequently do follow, because they retained a person rather than a firm. A practice serving individuals is easier to start and harder to scale; a practice serving institutions is the reverse.",
-     "Referral relationships are the most durable source and the slowest to build. Other lawyers refer work to people they trust and remember. Both of those decay with absence, which is why the marketing that works in this profession is mostly visibility and education rather than advertising, Module 6."
+     "Referral relationships are the most durable source and the slowest to build. Other lawyers refer work to people they trust and remember. Both of those decay with absence, which is why the marketing that works in this profession is mostly visibility and education rather than advertising (Module 6)."
     ]
    },
    {
@@ -749,7 +749,7 @@
     "h": "Choosing a model"
    },
    {
-    "p": "Four, and the honest framing is that this is a fixed-cost decision rather than an identity."
+    "p": "There are four, and the honest framing is that this is a fixed-cost decision rather than an identity."
    },
    {
     "table": [
@@ -760,28 +760,28 @@
      ],
      [
       "Traditional premises",
-      "Highest fixed cost, longest commitment, least reversible.",
-      "Practices where clients attend, where staff work together, or where the work requires it. Increasingly the exception rather than the default."
+      "It has the highest fixed cost and the longest commitment, and it is the least reversible.",
+      "It suits practices where clients attend, where staff work together, or where the work requires it. It is increasingly the exception rather than the default."
      ],
      [
       "Virtual",
-      "Lowest fixed cost. Technology and confidentiality obligations do not diminish, they change shape.",
-      "Most solo practices, and most practices that do not need a waiting room. The saving is real; the discipline required is underestimated."
+      "It has the lowest fixed cost. Technology and confidentiality obligations do not diminish, they change shape.",
+      "It suits most solo practices, and most practices that do not need a waiting room. The saving is real; the discipline required is underestimated."
      ],
      [
       "Hybrid, meeting space on demand",
-      "Low fixed cost with a variable overlay.",
-      "The default for most new small firms, and usually the right answer."
+      "It has a low fixed cost with a variable overlay.",
+      "It is the default for most new small firms, and usually the right answer."
      ],
      [
       "Of counsel, or contract work as a bridge",
-      "Lowest risk, lowest autonomy.",
-      "Building a practice while somebody else carries the fixed costs. The most under-used route and the one least talked about."
+      "It carries the lowest risk and the lowest autonomy.",
+      "It lets you build a practice while somebody else carries the fixed costs. It is the most under-used route and the one least talked about."
      ]
     ]
    },
    {
-    "p": "Two points about reversibility, and they are the practical heart of this module."
+    "p": "There are two points about reversibility, and they are the practical heart of this module."
    },
    {
     "p": "Almost every decision here is reversible within a quarter. The structure can change (Module 3). The software can change. The model can change. Even the practice area can change."
@@ -813,7 +813,7 @@
     "p": "Spend your worry correctly: nearly everything here is reversible within a quarter, except a lease and the insurance position on a day that has already happened."
    },
    {
-    "p": "Next module: the regulatory floor, everything the Law Society requires from day one, and the four obligations that are engaged before most people notice."
+    "p": "The next module covers the regulatory floor, everything the Law Society requires from day one, and the four obligations that are engaged before most people notice."
    },
    {
     "p": "This module is professional education, not legal, accounting or business advice, and does not create a lawyer-client relationship. It describes the position in Ontario as at the date of publication. Figures are illustrative or are stated as at a particular year and move annually. Obligations on leaving a firm depend on the facts, on any agreement in place and on the Rules of Professional Conduct, get advice before acting on them. Every scenario in this module is constructed."
@@ -822,19 +822,19 @@
   "checks": [
    {
     "q": "Why does the fixed-versus-variable split matter more than the total cost?",
-    "a": "As it determines what a slow month does to you. Fixed costs arrive whether or not the phone rings, so a practice weighted to fixed cost has a floor it must clear every month before anything is earned. A practice weighted to variable cost can absorb a bad quarter. Two firms with identical annual expenses can have completely different survival odds depending on how those expenses are shaped, which is why the first exercise is to sort the list rather than to total it."
+    "a": "It matters because it determines what a slow month does to you. Fixed costs arrive whether or not the phone rings, so a practice weighted to fixed cost has a floor it must clear every month before anything is earned. A practice weighted to variable cost can absorb a bad quarter. Two firms with identical annual expenses can have completely different survival odds depending on how those expenses are shaped, which is why the first exercise is to sort the list rather than to total it."
    },
    {
     "q": "A lawyer says she needs six months of savings before she opens. What is missing from that calculation?",
-    "a": "Three things. The ninety-day lag between doing work and being paid for it, which means month one’s work funds month three at the earliest. First-year realisation, which is at its worst precisely when there is no history, no leverage and no capacity to be firm about collection. The disbursements the firm will carry on live files, experts, reports, filing fees, which are not an expense but a loan the firm makes to its own clients. The honest question is not how long she can live without income; it is how long she can fund her household, the practice’s fixed costs and those disbursements before collections match outgoings."
+    "a": "There are three things. The first is the ninety-day lag between doing work and being paid for it, which means month one’s work funds month three at the earliest. The second is first-year realisation, which is at its worst precisely when there is no history, no leverage and no capacity to be firm about collection. The third is the disbursements the firm will carry on live files, experts, reports, filing fees, which are not an expense but a loan the firm makes to its own clients. The honest question is not how long she can live without income; it is how long she can fund her household, the practice’s fixed costs and those disbursements before collections match outgoings."
    },
    {
     "q": "Is planning to do contract work for the first year a sign of a weak plan?",
-    "a": "No, generally the opposite. A bridge is how a large share of successful practices were actually started, and the profession is quiet enough about it that people believe they are the only one doing it. Contract work, per diems, agency appearances, part-time in-house or a household carried by other income all buy the runway the arithmetic actually requires. A plan that names its bridge is more credible than one that assumes a full book from month one."
+    "a": "No, it is generally the opposite. A bridge is how a large share of successful practices were actually started, and the profession is quiet enough about it that people believe they are the only one doing it. Contract work, per diems, agency appearances, part-time in-house or a household carried by other income all buy the runway the arithmetic actually requires. A plan that names its bridge is more credible than one that assumes a full book from month one."
    },
    {
     "q": "Four clients have said they will follow you. How many should the plan assume?",
-    "a": "However many have said so in writing, after being told the fee. The rest are goodwill, which is sincere and not bankable: the general counsel is overruled by procurement, the individual’s matter settles before you open, the referral source forgets because you are no longer in front of them. Institutional clients frequently cannot follow at all, because panel arrangements and procurement rules make a one-lawyer firm ineligible, plan on that assumption. None of this is a reason not to open; it is a reason to set the runway against the written number rather than the hoped-for one."
+    "a": "Assume as many as have said so in writing, after being told the fee. The rest are goodwill, which is sincere and not bankable: the general counsel is overruled by procurement, the individual’s matter settles before you open, the referral source forgets because you are no longer in front of them. Institutional clients frequently cannot follow at all, because panel arrangements and procurement rules make a one-lawyer firm ineligible, plan on that assumption. None of this is a reason not to open; it is a reason to set the runway against the written number rather than the hoped-for one."
    },
    {
     "q": "What single principle resolves most questions about leaving a firm?",
@@ -842,25 +842,25 @@
    },
    {
     "q": "Which obligations follow a lawyer out of the firm they are leaving?",
-    "a": "Confidentiality in respect of every client of the former firm, not merely those the lawyer acted for; and the conflicts that arise from what the lawyer knows, which travel to the new practice and must be identified there (Module 8). Undertakings personally given also survive, and unfinished work, trust balances and rendered and unrendered accounts all have to be dealt with properly rather than left. Client files and client information are not the departing lawyer’s to take; precedents and know-how depend on the arrangement and should not be assumed."
+    "a": "The obligations are confidentiality in respect of every client of the former firm, not merely those the lawyer acted for; and the conflicts that arise from what the lawyer knows, which travel to the new practice and must be identified there (Module 8). Undertakings personally given also survive, and unfinished work, trust balances and rendered and unrendered accounts all have to be dealt with properly rather than left. Client files and client information are not the departing lawyer’s to take; precedents and know-how depend on the arrangement and should not be assumed."
    },
    {
     "q": "Which decisions in this module are genuinely hard to reverse?",
-    "a": "Two. A premises lease, which binds for years and is the only decision here with a multi-year commitment attached. The insurance position on a day that has already passed, whether coverage was in place when the work was done cannot be fixed retrospectively at all. Everything else, structure, software, model, even practice area, can be changed within a quarter. Most people allocate their deliberation exactly backwards: weeks on the name and the branding, an afternoon on the insurance."
+    "a": "There are two. The first is a premises lease, which binds for years and is the only decision here with a multi-year commitment attached. The second is the insurance position on a day that has already passed: whether coverage was in place when the work was done cannot be fixed retrospectively at all. Everything else, structure, software, model, even practice area, can be changed within a quarter. Most people allocate their deliberation exactly backwards: weeks on the name and the branding, an afternoon on the insurance."
    },
    {
     "q": "What is the argument for engaging a bookkeeper before the first transaction rather than after the first quarter?",
-    "a": "That the records By-Law 9 requires must exist from the first transaction, and reconstructing them later is both expensive and, in places, impossible, a monthly trust comparison cannot be created retrospectively within twenty-five days of a month that has passed. Module 4 sets out what is required. The cost of competent bookkeeping is small against the cost of a Law Society audit finding, and the lawyer remains responsible for the records regardless of who keeps them, which is the point people miss when they treat it as an expense to defer."
+    "a": "The records By-Law 9 requires must exist from the first transaction, and reconstructing them later is both expensive and, in places, impossible, a monthly trust comparison cannot be created retrospectively within twenty-five days of a month that has passed. Module 4 sets out what is required. The cost of competent bookkeeping is small against the cost of a Law Society audit finding, and the lawyer remains responsible for the records regardless of who keeps them, which is the point people miss when they treat it as an expense to defer."
    }
   ]
  },
  "cross-border-private-lending": {
   "module": "Before You Lend Across the Border",
-  "intro": "The written module. Reading time: about 11 minutes. Business content, with a professionalism segment at the end on the limits of your own licence.",
+  "intro": "This is the written module. Reading time is about 11 minutes. It is business content, with a professionalism segment at the end on the limits of your own licence.",
   "lowdown": "/law-school/xb401-m01-lowdown.pdf",
   "blocks": [
    {
-    "p": "Fifteen years of clean files."
+    "p": "He has fifteen years of clean files."
    },
    {
     "p": "He knows his market, he prices well, he has never had a loan he could not recover on, and the referral that came in last spring was the best-looking deal of the year, a strong borrower, a property he understood, a loan-to-value he would have taken twice over at home."
@@ -869,10 +869,10 @@
     "p": "The loan is unenforceable."
    },
    {
-    "p": "Not because the borrower lied. Not because the property was overvalued. Not because of anything that would show up in an underwriting review. It is unenforceable because of where the property is, and because nobody asked that question in the way it needed to be asked, which is not \"what state is it in\" but \"what does that state require of a person who lends money secured by land inside it.\""
+    "p": "It is not because the borrower lied. It is not because the property was overvalued. It is not because of anything that would show up in an underwriting review. It is unenforceable because of where the property is, and because nobody asked that question in the way it needed to be asked, which is not \"what state is it in\" but \"what does that state require of a person who lends money secured by land inside it.\""
    },
    {
-    "p": "This is the first module of the last stream in the Knowledge Bank, and it is the one that sets up every module after it. Not with law, with two questions."
+    "p": "This is the first module of the last stream in the Knowledge Bank, and it is the one that sets up every module after it. It begins not with law but with two questions."
    },
    {
     "h": "Why the money goes south"
@@ -990,15 +990,15 @@
    },
    {
     "ul": [
-     "Module 2: licensing. Before the loan. The most expensive misconception in the business, and the one to resolve first.",
-     "Module 3: the rate. Both directions. Canada changed its criminal interest rate and a great many lenders have not noticed.",
-     "Module 4: structure, tax and withholding. Decided at the beginning, lived with for years, and the source of the most common unpleasant surprise in the first payment cycle.",
-     "Module 5: raising the money. The module that turns a successful lender into a regulated one without their noticing.",
-     "Module 6: underwriting. Where the state differences first become visible on paper.",
-     "Module 7: security and title. Why the document package is five documents rather than one, and why the closing is run by a company rather than a lawyer.",
-     "Module 8: the documents. What travels across the border and what does not.",
-     "Module 9: when it goes wrong. The module that justifies the course. The enforcement route is chosen at origination, whether or not anybody chose it deliberately.",
-     "Module 10: compliance, and the practice you are actually building. The obligations that do not care whether a licence was required, and the honest question of what kind of operation this is becoming."
+     "Module 2: licensing. This comes before the loan. It is the most expensive misconception in the business, and the one to resolve first.",
+     "Module 3: the rate. It runs in both directions. Canada changed its criminal interest rate and a great many lenders have not noticed.",
+     "Module 4: structure, tax and withholding. It is decided at the beginning, lived with for years, and the source of the most common unpleasant surprise in the first payment cycle.",
+     "Module 5: raising the money. This is the module that turns a successful lender into a regulated one without their noticing.",
+     "Module 6: underwriting. This is where the state differences first become visible on paper.",
+     "Module 7: security and title. It explains why the document package is five documents rather than one, and why the closing is run by a company rather than a lawyer.",
+     "Module 8: the documents. It covers what travels across the border and what does not.",
+     "Module 9: when it goes wrong. This is the module that justifies the course. The enforcement route is chosen at origination, whether or not anybody chose it deliberately.",
+     "Module 10: compliance, and the practice you are actually building. It covers the obligations that do not care whether a licence was required, and the honest question of what kind of operation this is becoming."
     ]
    },
    {
@@ -1011,7 +1011,7 @@
     "p": "This portion is professionalism content and is deliberately placed last so it can be separated."
    },
    {
-    "p": "A point that belongs at the very front of the stream even though it sits at the back of this module, because it governs how every lawyer watching should use everything that follows."
+    "p": "This is a point that belongs at the very front of the stream even though it sits at the back of this module, because it governs how every lawyer watching should use everything that follows."
    },
    {
     "p": "An Ontario licensee is not admitted in any United States jurisdiction. That is obvious when stated and routinely forgotten in practice, because the pressure runs the other way: the client is Canadian, the relationship is long-standing, the question sounds simple, and saying \"I do not know, and I am not permitted to advise you on that\" feels like a failure of service."
@@ -1021,9 +1021,9 @@
    },
    {
     "ul": [
-     "Competence. A lawyer must not act in a matter they are not competent to handle, and competence includes recognising the edge of one’s own knowledge. A cross-border file has a whole jurisdiction on the other side of that edge.",
-     "The unauthorized practice of law. Advising on the law of a jurisdiction in which one is not admitted is a serious matter in the jurisdiction concerned, and it is not cured by describing the advice as general information, or by giving it to a sophisticated client who asked for it.",
-     "Candour about scope. The client must understand what you are doing and what you are not. A lender who believes his Canadian lawyer has the whole file covered will not retain local counsel, and will discover the gap at the worst possible moment."
+     "You must be competent. A lawyer must not act in a matter they are not competent to handle, and competence includes recognising the edge of one’s own knowledge. A cross-border file has a whole jurisdiction on the other side of that edge.",
+     "Unauthorized practice is a risk. Advising on the law of a jurisdiction in which one is not admitted is a serious matter in the jurisdiction concerned, and it is not cured by describing the advice as general information, or by giving it to a sophisticated client who asked for it.",
+     "You must be candid about scope. The client must understand what you are doing and what you are not. A lender who believes his Canadian lawyer has the whole file covered will not retain local counsel, and will discover the gap at the worst possible moment."
     ]
    },
    {
@@ -1037,7 +1037,7 @@
    },
    {
     "ul": [
-     "Answer the two questions in writing. Where is the property, and who is the borrower.",
+     "Answer the two questions in writing: where is the property, and who is the borrower.",
      "Identify the state, not the country, in every document and every conversation from the first day.",
      "Retain local counsel in that state before the commitment letter, not before the closing.",
      "Scope your own retainer in writing if you are the lawyer, and say the sentence out loud if you are.",
@@ -1058,7 +1058,7 @@
     "p": "For the lawyers: competence includes knowing the boundary of your own licence. Scope the retainer in writing, bring in counsel admitted where the property is, and tell the client you are doing it. That is the service, not the limitation."
    },
    {
-    "p": "Next module: licensing, and the sentence that has cost more Canadian lenders more money than any other in this business."
+    "p": "The next module covers licensing, and the sentence that has cost more Canadian lenders more money than any other in this business."
    },
    {
     "p": "This module is professional education, not legal, tax or investment advice, and does not create a lawyer-client relationship. Nothing in it is advice on the law of any United States jurisdiction, and the presenter is not admitted in any United States jurisdiction. Licensing, usury, security, closing and enforcement are matters of state law and differ materially between states; local counsel must be retained in any state in which a loan is made. Every scenario in this module is constructed."
@@ -1067,11 +1067,11 @@
   "checks": [
    {
     "q": "What are the two questions that must be answered before anything else on a cross-border file?",
-    "a": "Where is the property, and who is the borrower. Everything else descends from those two answers. From the first: licensing, the usury cap and whether a choice-of-law clause escapes it, the form of the security instrument, how the closing is run, and whether foreclosure is judicial or non-judicial and whether a deficiency survives it. From the second: whether the loan is genuinely business-purpose, which usury exemption is available, withholding and the portfolio interest position, entity authority and who may sign, and whether a guaranty from a related entity is worth anything. Both answers are recorded in writing on the day the file opens."
+    "a": "The two questions are where the property is and who the borrower is. Everything else descends from those two answers. From the first: licensing, the usury cap and whether a choice-of-law clause escapes it, the form of the security instrument, how the closing is run, and whether foreclosure is judicial or non-judicial and whether a deficiency survives it. From the second: whether the loan is genuinely business-purpose, which usury exemption is available, withholding and the portfolio interest position, entity authority and who may sign, and whether a guaranty from a related entity is worth anything. Both answers are recorded in writing on the day the file opens."
    },
    {
     "q": "Why is \"there is no American law\" more than a caution about regional variation?",
-    "a": "As the divergence is structural rather than cosmetic. Different states secure the same loan with different instruments; one enforces through a court over many months while its neighbour enforces through a trustee in weeks; in one state the lender may pursue the shortfall after foreclosure and in another the enforcement route itself extinguishes that right; in one state a licence is required to make the loan at all and across the line it is not. These are not variations in detail. Each of them changes what the loan is worth."
+    "a": "The divergence is structural rather than cosmetic. Different states secure the same loan with different instruments; one enforces through a court over many months while its neighbour enforces through a trustee in weeks; in one state the lender may pursue the shortfall after foreclosure and in another the enforcement route itself extinguishes that right; in one state a licence is required to make the loan at all and across the line it is not. These are not variations in detail. Each of them changes what the loan is worth."
    },
    {
     "q": "Which parts of the analysis are federal and which are state?",
@@ -1079,15 +1079,15 @@
    },
    {
     "q": "A client asks whether he needs a licence to make a loan in Arizona. You are an Ontario licensee. What is the correct response?",
-    "a": "That you are not admitted in Arizona, cannot advise on Arizona law, and will retain counsel who is. Then do it, before the commitment letter, not before the closing. Describing the answer as general information does not cure it, and neither does the client being sophisticated and having asked. The correct service is to scope your own retainer in writing, advise on the Canadian elements, coordinate the file, and instruct local counsel; that is more valuable to the client than an opinion you were not entitled to give."
+    "a": "You say that you are not admitted in Arizona, cannot advise on Arizona law, and will retain counsel who is. Then you do it, before the commitment letter, not before the closing. Describing the answer as general information does not cure it, and neither does the client being sophisticated and having asked. The correct service is to scope your own retainer in writing, advise on the Canadian elements, coordinate the file, and instruct local counsel; that is more valuable to the client than an opinion you were not entitled to give."
    },
    {
     "q": "Which three professional obligations converge on the cross-border file?",
-    "a": "Competence, a lawyer must not act in a matter they are not competent to handle, and competence includes recognising the edge of one’s own knowledge. The unauthorized practice of law, advising on the law of a jurisdiction in which one is not admitted is a serious matter in that jurisdiction. Candour about scope, the client must understand what is and is not covered, because a client who believes his Canadian lawyer has the whole file will not retain local counsel and will discover the gap at the worst moment."
+    "a": "The three are competence, the unauthorized practice of law, and candour about scope. A lawyer must not act in a matter they are not competent to handle, and competence includes recognising the edge of one’s own knowledge. Advising on the law of a jurisdiction in which one is not admitted is a serious matter in that jurisdiction. The client must understand what is and is not covered, because a client who believes his Canadian lawyer has the whole file will not retain local counsel and will discover the gap at the worst moment."
    },
    {
     "q": "Why does the course teach questions rather than answers?",
-    "a": "As a stream that purported to give state-by-state answers would be wrong within a year and dangerous immediately. The realistic objective is that a participant can run a competent first conversation with counsel in any state, using the right vocabulary, and can tell when an answer is incomplete. That skill is achievable and genuinely valuable. Knowing the law of fifty states is not achievable, and a lender who believes they have acquired it is more dangerous than one who knows they have not."
+    "a": "A stream that purported to give state-by-state answers would be wrong within a year and dangerous immediately. The realistic objective is that a participant can run a competent first conversation with counsel in any state, using the right vocabulary, and can tell when an answer is incomplete. That skill is achievable and genuinely valuable. Knowing the law of fifty states is not achievable, and a lender who believes they have acquired it is more dangerous than one who knows they have not."
    },
    {
     "q": "When should local counsel be retained, and why does the timing matter?",
